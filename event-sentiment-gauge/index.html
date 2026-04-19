@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Sentiment Score Gauge Card</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="gauge-card" id="sentimentCard" aria-label="Event Sentiment Score Card">
+        <header class="card-header">
+          <h1>Event Sentiment Score</h1>
+          <p>CIBIL-style sentiment strength indicator</p>
+        </header>
+
+        <div class="gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 420 250" role="img" aria-label="Semicircular sentiment gauge">
+            <defs>
+              <linearGradient id="grad-poor" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff6a6a" />
+                <stop offset="100%" stop-color="#f03e3e" />
+              </linearGradient>
+              <linearGradient id="grad-average" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffb46b" />
+                <stop offset="100%" stop-color="#ff8a3d" />
+              </linearGradient>
+              <linearGradient id="grad-good" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffe788" />
+                <stop offset="100%" stop-color="#ffd43b" />
+              </linearGradient>
+              <linearGradient id="grad-excellent" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#86efac" />
+                <stop offset="100%" stop-color="#22c55e" />
+              </linearGradient>
+              <radialGradient id="needle-glow" cx="50%" cy="50%" r="60%">
+                <stop offset="0%" stop-color="#33d6ff" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#33d6ff" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <path class="track" d="M 60 210 A 150 150 0 0 1 360 210" />
+
+            <g class="segment" data-key="poor">
+              <path class="segment-path" id="seg-poor" />
+            </g>
+            <g class="segment" data-key="average">
+              <path class="segment-path" id="seg-average" />
+            </g>
+            <g class="segment" data-key="good">
+              <path class="segment-path" id="seg-good" />
+            </g>
+            <g class="segment" data-key="excellent">
+              <path class="segment-path" id="seg-excellent" />
+            </g>
+
+            <g class="needle-group" id="needleGroup">
+              <circle class="needle-glow" cx="210" cy="210" r="24" />
+              <line class="needle" x1="210" y1="210" x2="210" y2="74" />
+              <circle class="needle-cap" cx="210" cy="210" r="12" />
+              <circle class="needle-cap-inner" cx="210" cy="210" r="4" />
+            </g>
+          </svg>
+
+          <div class="segment-tags" id="segmentTags" aria-hidden="true"></div>
+        </div>
+
+        <div class="score-block">
+          <p class="score-value"><span id="scoreValue">0</span> / 900</p>
+          <p class="score-meaning" id="scoreMeaning">Waiting for visibility trigger</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="gauge.js"></script>
+  </body>
+</html>

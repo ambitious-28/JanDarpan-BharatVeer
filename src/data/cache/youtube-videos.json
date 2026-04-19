@@ -1,0 +1,400 @@
+{
+  "success": true,
+  "videos": [
+    {
+      "video_id": "dv3PH-n6RHc",
+      "title": "AAP vs BJP | Arvind Kejriwal | Netanyahu से मुलाकात पर PM Modi पर भड़के केजरीवाल! #israeliranwar",
+      "channel": "Times Now Navbharat",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 92,
+      "positive_count": 4,
+      "neutral_count": 56,
+      "negative_count": 32,
+      "sentiment_score": "-0.304",
+      "avg_confidence": "54.85",
+      "latest_comment_at": "2026-03-27T08:16:57.000Z",
+      "fetched_at": "2026-03-27T03:57:15.651Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAP"
+      ],
+      "anger_count": "2",
+      "joy_count": "2",
+      "fear_count": "27",
+      "sadness_count": "2",
+      "surprise_count": "0",
+      "disgust_count": "0",
+      "neutral_emotion_count": "43",
+      "overall_sentiment": "negative",
+      "emotion_breakdown": {
+        "anger": 2,
+        "joy": 2,
+        "fear": 29,
+        "sadness": 2,
+        "surprise": 0,
+        "disgust": 0,
+        "neutral": 47
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "video_id": "6Ur8ZillUTY",
+      "title": "&#39;PM Modi And Amit Shah Are Going&#39;: Former Delhi CM Arvind Kejriwal At Sanjay Raut&#39;s Book Launch",
+      "channel": "HW News English",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 91,
+      "positive_count": 22,
+      "neutral_count": 61,
+      "negative_count": 8,
+      "sentiment_score": "0.154",
+      "avg_confidence": "66.23",
+      "latest_comment_at": "2026-03-27T03:13:45.000Z",
+      "fetched_at": "2026-03-27T03:56:31.363Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAP",
+        "BJP",
+        "INC"
+      ],
+      "anger_count": "1",
+      "joy_count": "10",
+      "fear_count": "1",
+      "sadness_count": "6",
+      "surprise_count": "20",
+      "disgust_count": "0",
+      "neutral_emotion_count": "2",
+      "overall_sentiment": "neutral",
+      "emotion_breakdown": {
+        "anger": 1,
+        "joy": 11,
+        "fear": 1,
+        "sadness": 7,
+        "surprise": 22,
+        "disgust": 0,
+        "neutral": 2
+      },
+      "dominant_emotion": "surprise"
+    },
+    {
+      "video_id": "XI3y91BFhVo",
+      "title": "Pink Foam On Yamuna? #PeekTV #News #Yamuna #Delhi #Pollution #BJP #RekhaGupta #Boat",
+      "channel": "Peek TV",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 78,
+      "positive_count": 10,
+      "neutral_count": 55,
+      "negative_count": 13,
+      "sentiment_score": "-0.038",
+      "avg_confidence": "61.76",
+      "latest_comment_at": "2026-03-27T07:11:00.000Z",
+      "fetched_at": "2026-03-27T03:15:31.313Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal",
+        "Modi"
+      ],
+      "parties": [
+        "AAP",
+        "BJP"
+      ],
+      "anger_count": "1",
+      "joy_count": "0",
+      "fear_count": "25",
+      "sadness_count": "0",
+      "surprise_count": "0",
+      "disgust_count": "1",
+      "neutral_emotion_count": "3",
+      "overall_sentiment": "neutral",
+      "emotion_breakdown": {
+        "anger": 1,
+        "joy": 0,
+        "fear": 32,
+        "sadness": 0,
+        "surprise": 0,
+        "disgust": 1,
+        "neutral": 4
+      },
+      "dominant_emotion": "fear"
+    },
+    {
+      "video_id": "HTflP2AjQVA",
+      "title": "Delhi Sahibi River 51 Km Complete Stretch latest Update 2026 | BJP Government Big Action",
+      "channel": "BROTHERS ENFIELD",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 77,
+      "positive_count": 61,
+      "neutral_count": 15,
+      "negative_count": 1,
+      "sentiment_score": "0.779",
+      "avg_confidence": "84.31",
+      "latest_comment_at": "2026-03-27T08:14:04.000Z",
+      "fetched_at": "2026-03-27T04:00:25.621Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal",
+        "Modi"
+      ],
+      "parties": [
+        "AAP",
+        "BJP"
+      ],
+      "anger_count": "0",
+      "joy_count": "14",
+      "fear_count": "1",
+      "sadness_count": "0",
+      "surprise_count": "1",
+      "disgust_count": "1",
+      "neutral_emotion_count": "60",
+      "overall_sentiment": "positive",
+      "emotion_breakdown": {
+        "anger": 0,
+        "joy": 18,
+        "fear": 1,
+        "sadness": 0,
+        "surprise": 1,
+        "disgust": 1,
+        "neutral": 78
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "video_id": "xCO8NeLhOSc",
+      "title": "🤔How many sheesh mahal does india have? #shortsfeed #arvindkejriwal #delhi",
+      "channel": "Aditya Gautam",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 76,
+      "positive_count": 3,
+      "neutral_count": 58,
+      "negative_count": 15,
+      "sentiment_score": "-0.158",
+      "avg_confidence": "74.17",
+      "latest_comment_at": "2026-03-27T09:12:50.000Z",
+      "fetched_at": "2026-03-27T05:00:50.435Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAM_AADMI_PARTY",
+        "AAP",
+        "BJP",
+        "CONGRESS"
+      ],
+      "anger_count": "2",
+      "joy_count": "0",
+      "fear_count": "74",
+      "sadness_count": "0",
+      "surprise_count": "0",
+      "disgust_count": "0",
+      "neutral_emotion_count": "0",
+      "overall_sentiment": "neutral",
+      "emotion_breakdown": {
+        "anger": 3,
+        "joy": 0,
+        "fear": 97,
+        "sadness": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "neutral": 0
+      },
+      "dominant_emotion": "fear"
+    },
+    {
+      "video_id": "urxHX26Zk_0",
+      "title": "Arvind Kejriwal का PM Modi और Amit Shah पर बड़ा बयान, क्यों कहा कुर्सी जाने वाली है...",
+      "channel": "News Tak",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 75,
+      "positive_count": 26,
+      "neutral_count": 41,
+      "negative_count": 8,
+      "sentiment_score": "0.240",
+      "avg_confidence": "59.32",
+      "latest_comment_at": "2026-03-27T08:08:11.000Z",
+      "fetched_at": "2026-03-27T03:57:06.866Z",
+      "constituency_ids": [
+        40
+      ],
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAP",
+        "BJP"
+      ],
+      "anger_count": "0",
+      "joy_count": "2",
+      "fear_count": "3",
+      "sadness_count": "0",
+      "surprise_count": "0",
+      "disgust_count": "0",
+      "neutral_emotion_count": "19",
+      "overall_sentiment": "positive",
+      "emotion_breakdown": {
+        "anger": 0,
+        "joy": 3,
+        "fear": 4,
+        "sadness": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "neutral": 25
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "video_id": "18q-MoO2j0o",
+      "title": "मोदी जी आपकी लोकप्रियता कम हो रही है! #modi #kejriwal",
+      "channel": "Aam Aadmi Party",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 63,
+      "positive_count": 49,
+      "neutral_count": 2,
+      "negative_count": 12,
+      "sentiment_score": "0.587",
+      "avg_confidence": "51.05",
+      "latest_comment_at": "2026-03-27T08:40:05.000Z",
+      "fetched_at": "2026-03-27T03:58:09.258Z",
+      "constituency_ids": [
+        32
+      ],
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAP",
+        "BJP",
+        "INC"
+      ],
+      "anger_count": "9",
+      "joy_count": "4",
+      "fear_count": "46",
+      "sadness_count": "0",
+      "surprise_count": "1",
+      "disgust_count": "0",
+      "neutral_emotion_count": "2",
+      "overall_sentiment": "positive",
+      "emotion_breakdown": {
+        "anger": 14,
+        "joy": 6,
+        "fear": 73,
+        "sadness": 0,
+        "surprise": 2,
+        "disgust": 0,
+        "neutral": 3
+      },
+      "dominant_emotion": "fear"
+    },
+    {
+      "video_id": "Jyph5InP53Q",
+      "title": "फ़र्ज़ी Logon Ko Arbvind Kejriwal Ka Jabab 😬#arvindkejriwal #news #mediaroast #godimedia",
+      "channel": "The Azimusshan Show",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 60,
+      "positive_count": 60,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "sentiment_score": "1.000",
+      "avg_confidence": "74.73",
+      "latest_comment_at": "2026-03-27T07:43:43.000Z",
+      "fetched_at": "2026-03-27T03:16:19.366Z",
+      "constituency_ids": null,
+      "politicians": [
+        "Kejriwal"
+      ],
+      "parties": [
+        "AAP",
+        "BJP"
+      ],
+      "anger_count": "1",
+      "joy_count": "3",
+      "fear_count": "56",
+      "sadness_count": "0",
+      "surprise_count": "0",
+      "disgust_count": "0",
+      "neutral_emotion_count": "0",
+      "overall_sentiment": "positive",
+      "emotion_breakdown": {
+        "anger": 2,
+        "joy": 5,
+        "fear": 93,
+        "sadness": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "neutral": 0
+      },
+      "dominant_emotion": "fear"
+    },
+    {
+      "video_id": "HH6NEXbatgg",
+      "title": "Ugliest Reality Of Yamuna? #Delhi #PeekTV #News #Yamuna #River #Water #Pollution #BJP #RekhaGupta",
+      "channel": "Peek TV",
+      "channel_id": null,
+      "thumbnail": null,
+      "video_url": null,
+      "comment_count": 60,
+      "positive_count": 7,
+      "neutral_count": 37,
+      "negative_count": 16,
+      "sentiment_score": "-0.150",
+      "avg_confidence": "68.02",
+      "latest_comment_at": "2026-03-26T10:58:52.000Z",
+      "fetched_at": "2026-03-26T06:33:30.644Z",
+      "constituency_ids": [
+        54
+      ],
+      "politicians": [
+        "Modi"
+      ],
+      "parties": [
+        "AAP",
+        "BJP"
+      ],
+      "anger_count": "1",
+      "joy_count": "0",
+      "fear_count": "10",
+      "sadness_count": "0",
+      "surprise_count": "0",
+      "disgust_count": "1",
+      "neutral_emotion_count": "2",
+      "overall_sentiment": "neutral",
+      "emotion_breakdown": {
+        "anger": 2,
+        "joy": 0,
+        "fear": 17,
+        "sadness": 0,
+        "surprise": 0,
+        "disgust": 2,
+        "neutral": 3
+      },
+      "dominant_emotion": "fear"
+    }
+  ],
+  "pagination": {
+    "total": 125,
+    "limit": 9,
+    "offset": 0,
+    "hasMore": true
+  }
+}

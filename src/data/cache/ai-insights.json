@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "insights": [
+    {
+      "title": "Yamuna Contamination Crisis Deepens in Okhla: Residents Report Alarming Health Issues",
+      "severity": "negative",
+      "trendLabel": "Critical Alert",
+      "trendDelta": "-18%",
+      "confidence": 85,
+      "summary": "The Yamuna River's continued contamination is severely impacting Okhla residents, particularly in areas like Batla House and Zakir Nagar. Reports of waterborne diseases and respiratory problems are increasing, raising concerns about the effectiveness of current AAP government initiatives to clean the river. Facing criticism from BJP MLA Rekha Gupta, urgent action is needed before the 2026 elections.",
+      "keyIssue": "Yamuna Pollution",
+      "regions": [
+        "South East Delhi"
+      ],
+      "recommendation": "The BJP should highlight the AAP's failures in cleaning the Yamuna, focusing on specific data related to pollution levels in Okhla. Simultaneously, present a concrete, localized plan for water purification and improved sanitation, emphasizing immediate relief and long-term solutions for the affected communities.",
+      "sparkline": [
+        80,
+        76,
+        72,
+        68,
+        62,
+        58,
+        52
+      ]
+    },
+    {
+      "title": "Traffic Congestion Fuels Frustration in Rohini: Sentiment Oscillates Between AAP's Promises and Ground Reality",
+      "severity": "neutral",
+      "trendLabel": "Trend Shift",
+      "trendDelta": "Shifting",
+      "confidence": 78,
+      "summary": "Rohini residents are expressing mixed sentiments regarding AAP's claims of addressing traffic congestion. While new infrastructure projects like the elevated corridor near Rithala Metro Station offer some hope, daily commutes remain challenging. Social media sentiment is fluctuating, reflecting a wait-and-see attitude as residents assess the long-term impact of these projects.",
+      "keyIssue": "Traffic Congestion",
+      "regions": [
+        "North West Delhi"
+      ],
+      "recommendation": "Conduct a real-time traffic study in Rohini to identify specific bottlenecks and propose targeted solutions. Share the findings publicly and engage with residents through town hall meetings to demonstrate a commitment to addressing their concerns. Implement a pilot project addressing a specific traffic issue to showcase tangible progress.",
+      "sparkline": [
+        40,
+        43,
+        47,
+        50,
+        54,
+        57,
+        60
+      ]
+    },
+    {
+      "title": "Improved Healthcare Access in Patparganj Boosts Public Satisfaction",
+      "severity": "positive",
+      "trendLabel": "Recovery",
+      "trendDelta": "+14%",
+      "confidence": 88,
+      "summary": "Recent upgrades to healthcare facilities in Patparganj, including the expansion of the Lal Bahadur Shastri Hospital and the introduction of mobile health clinics, have led to increased public satisfaction. Residents report improved access to medical services and shorter wait times. Social media sentiment reflects a positive shift in perception, with many praising the BJP government's efforts to improve healthcare infrastructure.",
+      "keyIssue": "Healthcare Improvement",
+      "regions": [
+        "East Delhi"
+      ],
+      "recommendation": "The BJP should amplify the positive impact of healthcare improvements in Patparganj through targeted advertising campaigns and community outreach programs. Highlight specific success stories and data points showcasing the improved quality of care and accessibility for residents. Consider launching a health awareness campaign focused on preventative care to further enhance public health outcomes.",
+      "sparkline": [
+        35,
+        40,
+        46,
+        52,
+        58,
+        63,
+        68
+      ]
+    }
+  ],
+  "cached": true
+}

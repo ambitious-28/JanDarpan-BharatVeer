@@ -1,0 +1,3178 @@
+{
+  "success": true,
+  "articles": [
+    {
+      "id": 193,
+      "article_url": "https://www.thehindu.com/elections/west-bengal-assembly/quirky-campaign-tactics-mark-west-bengal-assembly-election-push/article70792649.ece",
+      "title": "Candidates take offbeat route to connect with voters in Bengal",
+      "content": "From kitchen visits to barber shop stunts, candidates across parties attempt unconventional voter connect ahead of the West Bengal Legislative Assembly election",
+      "excerpt": "From kitchen visits to barber shop stunts, candidates across parties attempt unconventional voter connect ahead of the West Bengal Legislative Assembly election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "89.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5522369742393494
+          },
+          {
+            "label": "surprise",
+            "score": 0.23134325444698334
+          },
+          {
+            "label": "joy",
+            "score": 0.0948827937245369
+          },
+          {
+            "label": "fear",
+            "score": 0.07677781581878662
+          },
+          {
+            "label": "anger",
+            "score": 0.02972516603767872
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8873207569122314,
+        "emotion_confidence": 55
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "West Bengal"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T20:05:57.000Z",
+      "fetched_at": "2026-03-27T15:54:07.450Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T15:54:07.450Z",
+      "guid": "article-70792649",
+      "content_hash": "029632f6a09e0fbc575dfea2203cc1e14d222ebd0d9ff8f0483ccc8a9d78b376",
+      "feed_id": "hindu-news",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 190,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-ec-orders-state-government-to-post-new-sps-for-4-districts-including-kancheepuram/article70793214.ece",
+      "title": "T.N. Assembly election: EC orders State government to post new SPs for 4 districts, including Kancheepuram",
+      "content": "It adds that the officers transferred out must not be posted in any poll-related posts till the completion of the election",
+      "excerpt": "It adds that the officers transferred out must not be posted in any poll-related posts till the completion of the election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "79.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "INC"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.6748959422111511
+          },
+          {
+            "label": "sadness",
+            "score": 0.13320131599903107
+          },
+          {
+            "label": "anger",
+            "score": 0.08323541283607483
+          },
+          {
+            "label": "disgust",
+            "score": 0.04238536208868027
+          },
+          {
+            "label": "surprise",
+            "score": 0.035680245608091354
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7896701693534851,
+        "emotion_confidence": 67
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:42:01.000Z",
+      "fetched_at": "2026-03-27T14:20:39.969Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:39.969Z",
+      "guid": "article-70793214",
+      "content_hash": "da7f47adff66ac4d9b4bdb0b9b7f136d493d4cf80e4b97063f9b09eae1a602d3",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:07.664Z"
+    },
+    {
+      "id": 191,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-negotiations-with-dmk-to-identify-constituencies-for-vck-completed-says-thirumavalavan/article70793282.ece",
+      "title": "T.N. Assembly election: negotiations with DMK to identify constituencies for VCK completed, says Thirumavalavan",
+      "content": "He says the constituencies allotted to his party will be announced soon",
+      "excerpt": "He says the constituencies allotted to his party will be announced soon",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "88.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.4448915421962738
+          },
+          {
+            "label": "joy",
+            "score": 0.431928426027298
+          },
+          {
+            "label": "surprise",
+            "score": 0.09342079609632492
+          },
+          {
+            "label": "sadness",
+            "score": 0.012267366982996464
+          },
+          {
+            "label": "anger",
+            "score": 0.009993044659495354
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8759623765945435,
+        "emotion_confidence": 44
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:42:00.000Z",
+      "fetched_at": "2026-03-27T14:20:40.671Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:40.671Z",
+      "guid": "article-70793282",
+      "content_hash": "1102d8e53c30d14a8df0656d5af0a4c5eb30a1110efc85cb709bd9e6b9e04d2f",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:07.854Z"
+    },
+    {
+      "id": 194,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-aiadmk-fields-new-face-in-sengottaiyans-stronghold-of-gobichettipalayam/article70792631.ece",
+      "title": "T.N. Assembly election: AIADMK fields new face in Sengottaiyan’s stronghold of Gobichettipalayam",
+      "content": "V.B. Prabhu, who joined the party in 2002, rose through the ranks to serve as deputy secretary of the party’s student wing for a decade. Over the past six months, he was the West Union secretary in the constituency",
+      "excerpt": "V.B. Prabhu, who joined the party in 2002, rose through the ranks to serve as deputy secretary of the party’s student wing for a decade. Over the past six months, he was the West Union secretary in the constituency",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "87.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.754400372505188
+          },
+          {
+            "label": "joy",
+            "score": 0.07557094097137451
+          },
+          {
+            "label": "fear",
+            "score": 0.0654384046792984
+          },
+          {
+            "label": "disgust",
+            "score": 0.04813075065612793
+          },
+          {
+            "label": "anger",
+            "score": 0.02298928052186966
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8684356212615967,
+        "emotion_confidence": 75
+      },
+      "constituency_id": null,
+      "topics": [
+        "education"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:33:26.000Z",
+      "fetched_at": "2026-03-27T15:54:08.765Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T15:54:08.765Z",
+      "guid": "article-70792631",
+      "content_hash": "3e27d7f759a067f35f0542b94f35fadb1dd10b6916f56efcf0cec921df8e9f0c",
+      "feed_id": "hindu-news",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 192,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-aiadmk-releases-second-list-of-candidates-retains-30-sitting-legislators/article70793449.ece",
+      "title": "T.N. Assembly election: AIADMK releases second list of candidates, retains 30 sitting legislators",
+      "content": "Prominent among those who did not figure in the list are former Ministers V. Saroja, V.M. Rajalakshmi, Vaigaichelvan, and ‘Mafoi’ K. Pandiarajan, all of whom lost in the 2021 election",
+      "excerpt": "Prominent among those who did not figure in the list are former Ministers V. Saroja, V.M. Rajalakshmi, Vaigaichelvan, and ‘Mafoi’ K. Pandiarajan, all of whom lost in the 2021 election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "80.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.44732189178466797
+          },
+          {
+            "label": "sadness",
+            "score": 0.339813232421875
+          },
+          {
+            "label": "surprise",
+            "score": 0.11309891939163208
+          },
+          {
+            "label": "anger",
+            "score": 0.04065284878015518
+          },
+          {
+            "label": "disgust",
+            "score": 0.023481188341975212
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8041744232177734,
+        "emotion_confidence": 45
+      },
+      "constituency_id": null,
+      "topics": [
+        "water"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:31:46.000Z",
+      "fetched_at": "2026-03-27T14:20:41.377Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:41.377Z",
+      "guid": "article-70793449",
+      "content_hash": "766a94e9c5669f07fd9883cff0a149f1270f16cd82c4d9c6f49c765b9fb824cb",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:08.965Z"
+    },
+    {
+      "id": 189,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/2026-tamil-nadu-assembly-election-will-be-a-close-battle-says-p-chidambaram/article70791976.ece",
+      "title": "2026 Tamil Nadu Assembly election will be a close battle, says P. Chidambaram",
+      "content": "Congress leader P. Chidambaram says 2026 Tamil Nadu Assembly election will not be one-sided like 2024 Lok Sabha polls; rules out inevitability of coalition government",
+      "excerpt": "Congress leader P. Chidambaram says 2026 Tamil Nadu Assembly election will not be one-sided like 2024 Lok Sabha polls; rules out inevitability of coalition government",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "83.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "CONGRESS"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.7618348002433777
+          },
+          {
+            "label": "fear",
+            "score": 0.13444191217422485
+          },
+          {
+            "label": "surprise",
+            "score": 0.03647635504603386
+          },
+          {
+            "label": "sadness",
+            "score": 0.029767373576760292
+          },
+          {
+            "label": "joy",
+            "score": 0.020073534920811653
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8316709399223328,
+        "emotion_confidence": 76
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:11:17.000Z",
+      "fetched_at": "2026-03-27T13:47:34.758Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T13:47:34.758Z",
+      "guid": "article-70791976",
+      "content_hash": "d3a97247c4f33880e94281fc7564da4a2082b292bb9d7c7b2d3091e4d8ab81b8",
+      "feed_id": "hindu-news",
+      "fetch_count": 3,
+      "last_fetched_at": "2026-03-27T15:54:09.165Z"
+    },
+    {
+      "id": 188,
+      "article_url": "https://www.thehindu.com/news/national/hoping-to-paper-cracks-in-brics-over-war-new-delhi-sends-out-invitations-for-fms-meet-and-summit/article70793530.ece",
+      "title": "Hoping to paper cracks in BRICS over war, New Delhi sends out invitations for FMs’ meet and Summit",
+      "content": "Iran-UAE tensions over strikes, U.S. boycott of South Africa at G-7, G-20 pose diplomatic challenges for India",
+      "excerpt": "Iran-UAE tensions over strikes, U.S. boycott of South Africa at G-7, G-20 pose diplomatic challenges for India",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "76.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.49534136056900024
+          },
+          {
+            "label": "anger",
+            "score": 0.3556578755378723
+          },
+          {
+            "label": "neutral",
+            "score": 0.08200845122337341
+          },
+          {
+            "label": "sadness",
+            "score": 0.038400840014219284
+          },
+          {
+            "label": "joy",
+            "score": 0.014795425347983837
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7551010847091675,
+        "emotion_confidence": 50
+      },
+      "constituency_id": 40,
+      "topics": [],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T17:51:10.000Z",
+      "fetched_at": "2026-03-27T12:32:58.236Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T12:32:58.236Z",
+      "guid": "article-70793530",
+      "content_hash": "98936bc4418ccc3072324d8da93e6c772b9ed8b63236f81cd9a01f694a779a2f",
+      "feed_id": "hindu-news",
+      "fetch_count": 8,
+      "last_fetched_at": "2026-03-27T15:54:09.359Z"
+    },
+    {
+      "id": 187,
+      "article_url": "https://www.thehindu.com/news/national/ed-arrests-al-falah-group-chairman-in-second-pmla-case/article70792307.ece",
+      "title": "ED arrests Al-Falah Group chief in another case",
+      "content": "On March 25, the agency took him into custody from Tihar Jail where he was lodged in judicial custody in a case related to Al-Falah Charitable Trust/Al-Falah University and allied institutions/entities, being investigated by the ED and the Delhi Police",
+      "excerpt": "On March 25, the agency took him into custody from Tihar Jail where he was lodged in judicial custody in a case related to Al-Falah Charitable Trust/Al-Falah University and allied institutions/entities, being investigated by the ED and the Delhi Police",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "86.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.4962601661682129
+          },
+          {
+            "label": "fear",
+            "score": 0.21213053166866302
+          },
+          {
+            "label": "neutral",
+            "score": 0.14233258366584778
+          },
+          {
+            "label": "sadness",
+            "score": 0.09974765032529831
+          },
+          {
+            "label": "disgust",
+            "score": 0.026200786232948303
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8550184965133667,
+        "emotion_confidence": 50
+      },
+      "constituency_id": null,
+      "topics": [
+        "education",
+        "safety"
+      ],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T17:07:46.000Z",
+      "fetched_at": "2026-03-27T11:41:45.663Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T11:41:45.663Z",
+      "guid": "article-70792307",
+      "content_hash": "66327556d9245bd7321f5133fff030537e5f9b936020fc5a6f4793573cd57a69",
+      "feed_id": "hindu-news",
+      "fetch_count": 9,
+      "last_fetched_at": "2026-03-27T14:20:41.853Z"
+    },
+    {
+      "id": 186,
+      "article_url": "https://indianexpress.com/article/cities/delhi/delhi-budget-cag-reports-aap-excise-policy-water-crisis-10605268/",
+      "title": "Yamuna contamination, losses due to excise policy: CAG reports at centre of Delhi govt’s attack on AAP on last day of Budget session",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "67.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [
+            "AAP"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.6631090641021729
+          },
+          {
+            "label": "anger",
+            "score": 0.26596394181251526
+          },
+          {
+            "label": "sadness",
+            "score": 0.025670945644378662
+          },
+          {
+            "label": "disgust",
+            "score": 0.024297574535012245
+          },
+          {
+            "label": "neutral",
+            "score": 0.014503139071166515
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.6659101247787476,
+        "emotion_confidence": 66
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Cities",
+        "Delhi"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T16:32:41.000Z",
+      "fetched_at": "2026-03-27T11:23:38.620Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T11:23:38.620Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10605268",
+      "content_hash": "5cbc014ff8c7b83cdb6032beb9c5b88214242dccd2135f41d50f9551b656bd12",
+      "feed_id": "ie-delhi",
+      "fetch_count": 20,
+      "last_fetched_at": "2026-03-27T16:00:01.339Z"
+    },
+    {
+      "id": 184,
+      "article_url": "https://indianexpress.com/article/cities/ahmedabad/vijay-vishwas-sabha-every-person-in-gujarat-will-get-rs-10-lakh-health-cover-if-aap-voted-to-power-kejriwal-in-dahod-10605259/",
+      "title": "Vijay Vishwas Sabha: Every person in Gujarat will get Rs 10 lakh health cover if AAP voted to power: Kejriwal in Dahod",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": "Aditi Raja",
+      "sentiment": "neutral",
+      "sentiment_confidence": "84.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "AAP"
+          ],
+          "politicians": [
+            "Kejriwal"
+          ],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.3885405659675598
+          },
+          {
+            "label": "fear",
+            "score": 0.3277168273925781
+          },
+          {
+            "label": "anger",
+            "score": 0.12512847781181335
+          },
+          {
+            "label": "joy",
+            "score": 0.07317069172859192
+          },
+          {
+            "label": "disgust",
+            "score": 0.03423745185136795
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8408461809158325,
+        "emotion_confidence": 39
+      },
+      "constituency_id": null,
+      "topics": [
+        "electricity",
+        "healthcare"
+      ],
+      "keywords": [
+        "Ahmedabad",
+        "Cities"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T16:22:04.000Z",
+      "fetched_at": "2026-03-27T11:00:06.360Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T11:00:06.360Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10605259",
+      "content_hash": "4b0eadc2f379ddfa6661ba22c53f9cba5fb1774ba02f1d339d3d97002ddc9197",
+      "feed_id": "ie-delhi",
+      "fetch_count": 21,
+      "last_fetched_at": "2026-03-27T16:00:01.487Z"
+    },
+    {
+      "id": 183,
+      "article_url": "https://www.hindustantimes.com/india-news/govt-institute-in-delhi-sends-2-200-students-home-as-fuel-crisis-hits-hostel-mess-101774626250559.html",
+      "title": "Govt institute in Delhi sends 2,200 students home as fuel crisis hits hostel mess",
+      "content": "Indian Agriculture Research Institute in Delhi, popularly known as Pusa Institute, has asked students of some batches to leave campus; classes online for them",
+      "excerpt": "Indian Agriculture Research Institute in Delhi, popularly known as Pusa Institute, has asked students of some batches to leave campus; classes online for them",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "53.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.4634353518486023
+          },
+          {
+            "label": "sadness",
+            "score": 0.31158363819122314
+          },
+          {
+            "label": "surprise",
+            "score": 0.0803261250257492
+          },
+          {
+            "label": "anger",
+            "score": 0.061888910830020905
+          },
+          {
+            "label": "fear",
+            "score": 0.05572047084569931
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5339664816856384,
+        "emotion_confidence": 46
+      },
+      "constituency_id": null,
+      "topics": [
+        "education"
+      ],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T16:03:19.000Z",
+      "fetched_at": "2026-03-27T11:00:05.731Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T11:00:05.731Z",
+      "guid": "https://www.hindustantimes.com/india-news/govt-institute-in-delhi-sends-2-200-students-home-as-fuel-crisis-hits-hostel-mess-101774626250559.html",
+      "content_hash": "ef991f0f42ddbac2838be1d2f54bfb957188b3360b8c3b088ff7b7c2b5f59337",
+      "feed_id": "ht-india",
+      "fetch_count": 20,
+      "last_fetched_at": "2026-03-27T16:00:01.314Z"
+    },
+    {
+      "id": 181,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-2026-voters-awareness-rally-held-in-cuddalore/article70792102.ece",
+      "title": "Tamil Nadu Assembly election 2026: Voters’ awareness rally held in Cuddalore",
+      "content": "",
+      "excerpt": null,
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "95.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.855353832244873
+          },
+          {
+            "label": "anger",
+            "score": 0.058597296476364136
+          },
+          {
+            "label": "joy",
+            "score": 0.04126598685979843
+          },
+          {
+            "label": "neutral",
+            "score": 0.017637845128774643
+          },
+          {
+            "label": "disgust",
+            "score": 0.011018350720405579
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.9541549682617188,
+        "emotion_confidence": 86
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T15:50:40.000Z",
+      "fetched_at": "2026-03-27T10:45:00.257Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T10:45:00.257Z",
+      "guid": "article-70792102",
+      "content_hash": "285f97c34ef001314ea58a9cbcd5b71e3f3f5b314ce4fb123fe3982781fc6ab7",
+      "feed_id": "hindu-news",
+      "fetch_count": 5,
+      "last_fetched_at": "2026-03-27T12:32:58.695Z"
+    },
+    {
+      "id": 185,
+      "article_url": "https://sports.ndtv.com/cricket/why-has-mitchell-starc-not-joined-delhi-capitals-yet-wife-alyssa-healy-reveals-reason-11275679",
+      "title": "Why Has Mitchell Starc Not Joined DC Yet? Wife Alyssa Healy Reveals Reason",
+      "content": "The date of Mitchell Starc's return is still unknown, with Delhi Capitals still waiting for a green signal from Cricket Australia.",
+      "excerpt": "The date of Mitchell Starc's return is still unknown, with Delhi Capitals still waiting for a green signal from Cricket Australia.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "86.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.7880498766899109
+          },
+          {
+            "label": "surprise",
+            "score": 0.09438218921422958
+          },
+          {
+            "label": "sadness",
+            "score": 0.052278656512498856
+          },
+          {
+            "label": "fear",
+            "score": 0.030417660251259804
+          },
+          {
+            "label": "anger",
+            "score": 0.025878852233290672
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8638724088668823,
+        "emotion_confidence": 79
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Cricket"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T15:41:46.000Z",
+      "fetched_at": "2026-03-27T11:23:38.614Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T11:23:38.614Z",
+      "guid": "11275679",
+      "content_hash": "f6e228c04247b808d3289b2d3552767b9b35a97a00b720a67ab3d512155159b6",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 5,
+      "last_fetched_at": "2026-03-27T12:00:02.017Z"
+    },
+    {
+      "id": 179,
+      "article_url": "https://www.hindustantimes.com/india-news/100-to-168-hours-lost-yearly-raghav-chadha-flags-traffic-crisis-in-metros-seeks-national-mission-101774624738239.html",
+      "title": "'100 to 168 hours lost yearly': Raghav Chadha flags traffic crisis in metros, seeks national mission",
+      "content": "AAP MP Raghav Chadha has raised alarm over traffic congestion in India's metro cities, where commuters waste 100 to 168 hours annually stuck in gridlock.&nbsp;",
+      "excerpt": "AAP MP Raghav Chadha has raised alarm over traffic congestion in India's metro cities, where commuters waste 100 to 168 hours annually stuck in gridlock.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "59.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [
+            "AAP"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.9845209717750549
+          },
+          {
+            "label": "anger",
+            "score": 0.007911738008260727
+          },
+          {
+            "label": "sadness",
+            "score": 0.0033463253639638424
+          },
+          {
+            "label": "surprise",
+            "score": 0.002028757007792592
+          },
+          {
+            "label": "neutral",
+            "score": 0.0010999984806403518
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5938413143157959,
+        "emotion_confidence": 98
+      },
+      "constituency_id": null,
+      "topics": [
+        "transport"
+      ],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T15:40:07.000Z",
+      "fetched_at": "2026-03-27T10:44:56.075Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T10:44:56.075Z",
+      "guid": "https://www.hindustantimes.com/india-news/100-to-168-hours-lost-yearly-raghav-chadha-flags-traffic-crisis-in-metros-seeks-national-mission-101774624738239.html",
+      "content_hash": "dce185bab330ca4c66b1deba13781010f7faba6b6f3dff7208e80a0f0bfd2924",
+      "feed_id": "ht-india",
+      "fetch_count": 22,
+      "last_fetched_at": "2026-03-27T16:00:01.459Z"
+    },
+    {
+      "id": 182,
+      "article_url": "https://www.thehindu.com/news/national/kerala/kerala-assembly-elections-2026-wildlife-incursion-a-vote-catcher-issue-in-many-constituencies/article70792944.ece",
+      "title": "Kerala Assembly Elections 2026: Wildlife incursion, a vote-catcher issue in many constituencies",
+      "content": "Wildlife attacks have claimed many lives and ruined farmers financially. So affected are the farmers that they have fielded a candidate in Kozhikode against the State Forest Minister. They are seeking the views of candidates across all constituencies regarding conflict mitigation plans. In at least one-fourth of the constituencies in the State, it is the main topic of electioneering",
+      "excerpt": "Wildlife attacks have claimed many lives and ruined farmers financially. So affected are the farmers that they have fielded a candidate in Kozhikode against the State Forest Minister. They are seeking the views of candidates across all constituencies regarding conflict mitigation plans. In at least one-fourth of the constituencies in the State, it is the main topic of electioneering",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "77.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [
+            "INC"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.6885986924171448
+          },
+          {
+            "label": "fear",
+            "score": 0.12136591225862503
+          },
+          {
+            "label": "disgust",
+            "score": 0.09073220938444138
+          },
+          {
+            "label": "neutral",
+            "score": 0.05531731992959976
+          },
+          {
+            "label": "sadness",
+            "score": 0.03961477428674698
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7744367122650146,
+        "emotion_confidence": 69
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Kerala"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T15:20:23.000Z",
+      "fetched_at": "2026-03-27T10:45:01.137Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T10:45:01.137Z",
+      "guid": "article-70792944",
+      "content_hash": "ff4073091cfbf5f8eaffc1e4288c3f2a33098d4b01152823ffc41083b59be6c3",
+      "feed_id": "hindu-news",
+      "fetch_count": 3,
+      "last_fetched_at": "2026-03-27T11:41:46.295Z"
+    },
+    {
+      "id": 178,
+      "article_url": "https://indianexpress.com/article/india/jodhpur-delhi-vande-bharat-express-train-gets-new-stoppage-check-station-timings-10604962/",
+      "title": "Jodhpur-Delhi Vande Bharat Express train gets new stoppage – check station, timings",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - India",
+      "source_type": "RSS",
+      "author": "Anish Mondal",
+      "sentiment": "neutral",
+      "sentiment_confidence": "95.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.7379412055015564
+          },
+          {
+            "label": "neutral",
+            "score": 0.12396922707557678
+          },
+          {
+            "label": "anger",
+            "score": 0.07479597628116608
+          },
+          {
+            "label": "sadness",
+            "score": 0.02717483788728714
+          },
+          {
+            "label": "disgust",
+            "score": 0.021234815940260887
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.946061372756958,
+        "emotion_confidence": 74
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T14:06:55.000Z",
+      "fetched_at": "2026-03-27T09:00:06.146Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T09:00:06.146Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10604962",
+      "content_hash": "ae43ef29620098bb147935716dfcb19873b0763fcc5add130859678e80fb0cc7",
+      "feed_id": "ie-india",
+      "fetch_count": 23,
+      "last_fetched_at": "2026-03-27T16:00:01.397Z"
+    },
+    {
+      "id": 177,
+      "article_url": "https://sports.ndtv.com/cricket/give-him-clarity-irfan-pathans-direct-message-to-delhi-capitals-over-out-of-favour-india-star-prithvi-shaw-11275031",
+      "title": "\"Give Him Clarity\": Pathan's Direct Message To DC Over Out-Of-Favour Star",
+      "content": "Ahead of the Indian Premier League (IPL) 2026 season, former Indian cricketer Irfan Pathan hailed Delhi Capitals (DC) opener KL Rahul's consistency and backed Prithvi Shaw to be his opening partner...",
+      "excerpt": "Ahead of the Indian Premier League (IPL) 2026 season, former Indian cricketer Irfan Pathan hailed Delhi Capitals (DC) opener KL Rahul's consistency and backed Prithvi Shaw to be his opening partner...",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "73.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "joy",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "joy",
+            "score": 0.8272690176963806
+          },
+          {
+            "label": "neutral",
+            "score": 0.12160667032003403
+          },
+          {
+            "label": "surprise",
+            "score": 0.029740091413259506
+          },
+          {
+            "label": "sadness",
+            "score": 0.009764939546585083
+          },
+          {
+            "label": "anger",
+            "score": 0.006821672432124615
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7315950989723206,
+        "emotion_confidence": 83
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Cricket"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T13:06:58.000Z",
+      "fetched_at": "2026-03-27T09:00:06.146Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T09:00:06.146Z",
+      "guid": "11275031",
+      "content_hash": "111b8c836da24cc355a9c5f401a078a00ea0e6dad20d5662c8bdd4d9e4b43252",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 173,
+      "article_url": "https://www.hindustantimes.com/india-news/raghav-chadha-welcomes-memes-on-his-rs-speeches-triggers-flood-in-replies-on-x-from-coconut-water-to-ditching-aap-101774612933016.html",
+      "title": "Raghav Chadha welcomes memes on his RS speeches, triggers flood in replies on X: From coconut water to 'ditching' AAP",
+      "content": "“Loving the memes, you guys are really creative.. keep them coming,” AAP Rajya Sabha member Raghav Chadha wrote on X, with a meme of his own too.",
+      "excerpt": "“Loving the memes, you guys are really creative.. keep them coming,” AAP Rajya Sabha member Raghav Chadha wrote on X, with a meme of his own too.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "positive",
+      "sentiment_confidence": "59.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "AAP"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.4741456210613251
+          },
+          {
+            "label": "joy",
+            "score": 0.4519404470920563
+          },
+          {
+            "label": "surprise",
+            "score": 0.02974070981144905
+          },
+          {
+            "label": "anger",
+            "score": 0.023103857412934303
+          },
+          {
+            "label": "disgust",
+            "score": 0.010811920277774334
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5863351821899414,
+        "emotion_confidence": 47
+      },
+      "constituency_id": null,
+      "topics": [
+        "water"
+      ],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T12:13:46.000Z",
+      "fetched_at": "2026-03-27T08:00:08.618Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T08:00:08.618Z",
+      "guid": "https://www.hindustantimes.com/india-news/raghav-chadha-welcomes-memes-on-his-rs-speeches-triggers-flood-in-replies-on-x-from-coconut-water-to-ditching-aap-101774612933016.html",
+      "content_hash": "cd339b68e41580006d8316a2332ce720f9a8cd8a920daa536c1e4b647c8d803d",
+      "feed_id": "ht-india",
+      "fetch_count": 25,
+      "last_fetched_at": "2026-03-27T16:00:01.600Z"
+    },
+    {
+      "id": 174,
+      "article_url": "https://www.ndtv.com/health/aiims-delhi-surgeons-remove-21-8-kg-uterine-sarcoma-in-high-risk-surgery-11274674",
+      "title": "AIIMS Delhi Surgeons Remove 21.8 Kg Uterine Sarcoma In High-Risk Surgery",
+      "content": "Doctors at AIIMS Delhi removed a massive 21.8-kg uterine sarcoma tumor from a 46-year-old woman in a complex five-hour surgery.",
+      "excerpt": "Doctors at AIIMS Delhi removed a massive 21.8-kg uterine sarcoma tumor from a 46-year-old woman in a complex five-hour surgery.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "80.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.40636542439460754
+          },
+          {
+            "label": "fear",
+            "score": 0.396444171667099
+          },
+          {
+            "label": "surprise",
+            "score": 0.08909109979867935
+          },
+          {
+            "label": "sadness",
+            "score": 0.05079497769474983
+          },
+          {
+            "label": "disgust",
+            "score": 0.03083970956504345
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7990959286689758,
+        "emotion_confidence": 41
+      },
+      "constituency_id": null,
+      "topics": [
+        "healthcare"
+      ],
+      "keywords": [
+        "Health"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T12:04:02.000Z",
+      "fetched_at": "2026-03-27T08:00:08.618Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T08:00:08.618Z",
+      "guid": "11274674",
+      "content_hash": "b5f975d479226ab0238698011357e76d35f4fcc341420ef626b2de45552e1156",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 175,
+      "article_url": "https://www.hindustantimes.com/india-news/aiims-delhi-surgeons-remove-21-8-kg-uterine-sarcoma-tumour-in-high-risk-operation-101774611869771.html",
+      "title": "AIIMS Delhi surgeons remove 21.8 kg uterine sarcoma tumour in high-risk operation",
+      "content": "The Delhi resident, who was also recently diagnosed with diabetes and hypertension, had endured progressive abdominal fullness for four months.&nbsp;",
+      "excerpt": "The Delhi resident, who was also recently diagnosed with diabetes and hypertension, had endured progressive abdominal fullness for four months.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "79.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.3749660849571228
+          },
+          {
+            "label": "sadness",
+            "score": 0.37278661131858826
+          },
+          {
+            "label": "surprise",
+            "score": 0.1514536291360855
+          },
+          {
+            "label": "fear",
+            "score": 0.058038972318172455
+          },
+          {
+            "label": "joy",
+            "score": 0.02032170072197914
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7941735982894897,
+        "emotion_confidence": 37
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T11:51:04.000Z",
+      "fetched_at": "2026-03-27T08:00:09.765Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T08:00:09.765Z",
+      "guid": "https://www.hindustantimes.com/india-news/aiims-delhi-surgeons-remove-21-8-kg-uterine-sarcoma-tumour-in-high-risk-operation-101774611869771.html",
+      "content_hash": "ed5b36f1188b28a715a7067e8ac1edeb24ab7e02a9adfdea9431f7dfb99a4732",
+      "feed_id": "ht-india",
+      "fetch_count": 25,
+      "last_fetched_at": "2026-03-27T16:00:01.745Z"
+    },
+    {
+      "id": 176,
+      "article_url": "https://www.hindustantimes.com/india-news/rain-and-thunderstorms-likely-in-chandigarh-delhi-on-march-29-30-imd-forecasts-wet-spell-across-north-india-101774605898677.html",
+      "title": "Rain and thunderstorms likely in Chandigarh, Delhi on March 29-30: IMD forecasts wet spell across North India",
+      "content": "The forecast comes amid ongoing thunderstorm activity, gusty winds and scattered rainfall reported across several parts of the country over the past 24 hours.",
+      "excerpt": "The forecast comes amid ongoing thunderstorm activity, gusty winds and scattered rainfall reported across several parts of the country over the past 24 hours.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "93.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.45424535870552063
+          },
+          {
+            "label": "fear",
+            "score": 0.16850842535495758
+          },
+          {
+            "label": "sadness",
+            "score": 0.14854960143566132
+          },
+          {
+            "label": "anger",
+            "score": 0.12389908730983734
+          },
+          {
+            "label": "surprise",
+            "score": 0.06658770143985748
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.9263352155685425,
+        "emotion_confidence": 45
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T11:40:24.000Z",
+      "fetched_at": "2026-03-27T08:00:10.947Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T08:00:10.947Z",
+      "guid": "https://www.hindustantimes.com/india-news/rain-and-thunderstorms-likely-in-chandigarh-delhi-on-march-29-30-imd-forecasts-wet-spell-across-north-india-101774605898677.html",
+      "content_hash": "9a147701aa027491ca77a64ea6c614d452c4e6ec94750759b2fcc10011fbd741",
+      "feed_id": "ht-india",
+      "fetch_count": 25,
+      "last_fetched_at": "2026-03-27T16:00:01.887Z"
+    },
+    {
+      "id": 171,
+      "article_url": "https://www.thehindu.com/videos/watch-kasaragod-decides-three-way-battle-kerala-elections-2026/article70792036.ece",
+      "title": "Watch: Kasaragod decides three-way battle: Kerala Elections 2026",
+      "content": "Kasaragod, Kerala’s northern gateway and “Saptha Bhasha Sangamam Bhoomi,” heads into the April 9 assembly election with a tight three-cornered contest. The Indian Union Muslim League-led UDF faces a strong challenge from the Bharatiya Janata Party, while the Communist Party of India (Marxist)-backed independent adds a third angle. UDF’s Kallatra Mahin Haji banks on legacy, BJP’s Ashwini M.L. pushes development, and LDF-supported Shanavas Padhoor targets grassroots voters. Key issues include healthcare gaps, dependence on Mangaluru, Endosulfan concerns, and linguistic rights.",
+      "excerpt": "Kasaragod, Kerala’s northern gateway and “Saptha Bhasha Sangamam Bhoomi,” heads into the April 9 assembly election with a tight three-cornered contest. The Indian Union Muslim League-led UDF faces a strong challenge from the Bharatiya Janata Party, while the Communist Party of India (Marxist)-backed independent adds a third angle. UDF’s Kallatra Mahin Haji banks on legacy, BJP’s Ashwini M.L. pushes development, and LDF-supported Shanavas Padhoor targets grassroots voters. Key issues include healthcare gaps, dependence on Mangaluru, Endosulfan concerns, and linguistic rights.",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "91.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "BJP",
+            "INC",
+            "BHARATIYA_JANATA_PARTY"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.9376538991928101
+          },
+          {
+            "label": "surprise",
+            "score": 0.019558491185307503
+          },
+          {
+            "label": "joy",
+            "score": 0.011969476006925106
+          },
+          {
+            "label": "fear",
+            "score": 0.010767728090286255
+          },
+          {
+            "label": "anger",
+            "score": 0.009634637273848057
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.9131435751914978,
+        "emotion_confidence": 94
+      },
+      "constituency_id": null,
+      "topics": [
+        "healthcare",
+        "development"
+      ],
+      "keywords": [
+        "Videos"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T10:04:50.000Z",
+      "fetched_at": "2026-03-27T05:10:27.609Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T05:10:27.609Z",
+      "guid": "article-70792036",
+      "content_hash": "bd58d20068e67a8fe510eab932368a4d7db3b274464ac1d925cacddc231962bb",
+      "feed_id": "hindu-news",
+      "fetch_count": 4,
+      "last_fetched_at": "2026-03-27T05:13:59.382Z"
+    },
+    {
+      "id": 172,
+      "article_url": "https://www.thehindu.com/news/national/coal-scam-delhi-court-acquits-ex-mp-vijay-darda-his-son-and-former-coal-secretary-hc-gupta/article70791932.ece",
+      "title": "Coal scam: Delhi court acquits ex-MP Vijay Darda, his son and former coal secretary H.C. Gupta",
+      "content": "The verdict brought an end to a high-profile legal battle that spanned over a decade",
+      "excerpt": "The verdict brought an end to a high-profile legal battle that spanned over a decade",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "77.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.3489930331707001
+          },
+          {
+            "label": "joy",
+            "score": 0.31369131803512573
+          },
+          {
+            "label": "anger",
+            "score": 0.12489022314548492
+          },
+          {
+            "label": "sadness",
+            "score": 0.10837450623512268
+          },
+          {
+            "label": "surprise",
+            "score": 0.037893034517765045
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7680038213729858,
+        "emotion_confidence": 35
+      },
+      "constituency_id": null,
+      "topics": [
+        "corruption"
+      ],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:54:44.000Z",
+      "fetched_at": "2026-03-27T05:10:29.199Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T05:10:29.199Z",
+      "guid": "article-70791932",
+      "content_hash": "bc8e6abd47c3f05731feb60d4be2f9377e6ff593f802c1fb6527b072bd90c0cc",
+      "feed_id": "hindu-news",
+      "fetch_count": 4,
+      "last_fetched_at": "2026-03-27T05:13:59.869Z"
+    },
+    {
+      "id": 163,
+      "article_url": "https://www.hindustantimes.com/india-news/pm-modi-must-use-his-relationships-to-help-end-us-iran-war-omar-abdullah-101774603748973.html",
+      "title": "PM Modi must use his relationships to help end US-Iran war: Omar Abdullah",
+      "content": "Abdullah, who is the the Leader of the House in Legislative Assembly, made the statement on Iran war after several National Conference MLAs pressed for it",
+      "excerpt": "Abdullah, who is the the Leader of the House in Legislative Assembly, made the statement on Iran war after several National Conference MLAs pressed for it",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "77.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [
+            "Modi"
+          ],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.6831849217414856
+          },
+          {
+            "label": "neutral",
+            "score": 0.1389368176460266
+          },
+          {
+            "label": "fear",
+            "score": 0.06469853967428207
+          },
+          {
+            "label": "surprise",
+            "score": 0.06405077874660492
+          },
+          {
+            "label": "disgust",
+            "score": 0.022076383233070374
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7670435905456543,
+        "emotion_confidence": 68
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:38:28.000Z",
+      "fetched_at": "2026-03-27T05:00:05.428Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T05:00:05.428Z",
+      "guid": "https://www.hindustantimes.com/india-news/pm-modi-must-use-his-relationships-to-help-end-us-iran-war-omar-abdullah-101774603748973.html",
+      "content_hash": "fcab0a892583d6d935c591b46414ee4e218d0f51d6dcbe57cfe3cb532b695440",
+      "feed_id": "ht-india",
+      "fetch_count": 30,
+      "last_fetched_at": "2026-03-27T16:00:02.028Z"
+    },
+    {
+      "id": 162,
+      "article_url": "https://indianexpress.com/article/cities/delhi/double-fix-for-mb-road-how-rs-1471-crore-proposed-transit-corridors-will-decongest-key-south-delhi-route-10604433/",
+      "title": "‘Double fix’ for MB Road: How Rs 1,471-crore proposed transit corridors will decongest key South Delhi route",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": "Gayathri Mani",
+      "sentiment": "neutral",
+      "sentiment_confidence": "87.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.8312836289405823
+          },
+          {
+            "label": "anger",
+            "score": 0.0683552697300911
+          },
+          {
+            "label": "neutral",
+            "score": 0.05646691098809242
+          },
+          {
+            "label": "disgust",
+            "score": 0.020335707813501358
+          },
+          {
+            "label": "surprise",
+            "score": 0.01455459464341402
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.867505669593811,
+        "emotion_confidence": 83
+      },
+      "constituency_id": null,
+      "topics": [
+        "transport"
+      ],
+      "keywords": [
+        "Cities",
+        "Delhi"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:35:49.000Z",
+      "fetched_at": "2026-03-27T05:00:05.385Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T05:00:05.385Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10604433",
+      "content_hash": "bb71a0d1d9aad3bda3857435129dba9fbc09931016880d38ec1acafbea92d829",
+      "feed_id": "ie-delhi",
+      "fetch_count": 30,
+      "last_fetched_at": "2026-03-27T16:00:01.677Z"
+    },
+    {
+      "id": 159,
+      "article_url": "https://indianexpress.com/article/cities/bangalore/raju-bolashetti-murder-dharwad-10604415/",
+      "title": "Karnataka ex-MLA’s son Raju Bolashetti killed over relationship, Rs 2 lakh dispute: Dharwad police",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "50.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.4892324209213257
+          },
+          {
+            "label": "fear",
+            "score": 0.35319387912750244
+          },
+          {
+            "label": "sadness",
+            "score": 0.09868118166923523
+          },
+          {
+            "label": "neutral",
+            "score": 0.03180433064699173
+          },
+          {
+            "label": "disgust",
+            "score": 0.017956426367163658
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5044913291931152,
+        "emotion_confidence": 49
+      },
+      "constituency_id": null,
+      "topics": [
+        "safety"
+      ],
+      "keywords": [
+        "Bangalore",
+        "Cities"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:22:36.000Z",
+      "fetched_at": "2026-03-27T03:56:15.767Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:56:15.767Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10604415",
+      "content_hash": "800d1c76eec211ff239aa56709a6b863a57dcefc1c379e0966b28eb247533a3b",
+      "feed_id": "ie-delhi",
+      "fetch_count": 38,
+      "last_fetched_at": "2026-03-27T16:00:01.839Z"
+    },
+    {
+      "id": 168,
+      "article_url": "https://www.hindustantimes.com/india-news/mlas-have-the-right-shivakumar-backs-cross-party-demand-for-free-ipl-tickets-takes-gyaan-dig-at-bjps-surya-101774601672839.html",
+      "title": "‘MLAs have the right’: Shivakumar backs cross-party demand for free IPL tickets, takes ‘gyaan’ dig at BJP's Surya",
+      "content": "The MLAs demand for free IPL tickets has blurred the party lines with lawmakers from Congress and BJP making the demand in unison.",
+      "excerpt": "The MLAs demand for free IPL tickets has blurred the party lines with lawmakers from Congress and BJP making the demand in unison.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "86.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "BJP",
+            "CONGRESS"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.8991962671279907
+          },
+          {
+            "label": "anger",
+            "score": 0.04926455393433571
+          },
+          {
+            "label": "disgust",
+            "score": 0.027881447225809097
+          },
+          {
+            "label": "surprise",
+            "score": 0.009520533494651318
+          },
+          {
+            "label": "joy",
+            "score": 0.006082493346184492
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8559094071388245,
+        "emotion_confidence": 90
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:21:22.000Z",
+      "fetched_at": "2026-03-27T05:00:06.206Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T05:00:06.206Z",
+      "guid": "https://www.hindustantimes.com/india-news/mlas-have-the-right-shivakumar-backs-cross-party-demand-for-free-ipl-tickets-takes-gyaan-dig-at-bjps-surya-101774601672839.html",
+      "content_hash": "e13956a11cf2f65506d98ba7c193ccbb317d5dc3670e1796566153632a28f954",
+      "feed_id": "ht-india",
+      "fetch_count": 30,
+      "last_fetched_at": "2026-03-27T16:00:02.173Z"
+    },
+    {
+      "id": 161,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/residents-demand-shifting-of-two-tasmac-outlets-at-kannankurichi/article70787315.ece",
+      "title": "Tamil Nadu Assembly election: Salem North constituency residents demand shifting of two TASMAC outlets",
+      "content": "At the Kannankurichi town panchayat, most of the lands have been developed into housing plots in the last 15 years and people are willing to buy lands in this panchayat as it is situated near the foothills of Yercaud.",
+      "excerpt": "At the Kannankurichi town panchayat, most of the lands have been developed into housing plots in the last 15 years and people are willing to buy lands in this panchayat as it is situated near the foothills of Yercaud.",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "85.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.6712930202484131
+          },
+          {
+            "label": "joy",
+            "score": 0.22233827412128448
+          },
+          {
+            "label": "anger",
+            "score": 0.05594228208065033
+          },
+          {
+            "label": "disgust",
+            "score": 0.01951265148818493
+          },
+          {
+            "label": "surprise",
+            "score": 0.01643321104347706
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8489524722099304,
+        "emotion_confidence": 67
+      },
+      "constituency_id": null,
+      "topics": [
+        "housing"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T09:06:01.000Z",
+      "fetched_at": "2026-03-27T04:01:10.548Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T04:01:10.548Z",
+      "guid": "article-70787315",
+      "content_hash": "c991b9d0b8734222ea9acbe6177bcb31daffbcb6fd85e5a83a3bddb371edf609",
+      "feed_id": "hindu-news",
+      "fetch_count": 6,
+      "last_fetched_at": "2026-03-27T05:14:00.183Z"
+    },
+    {
+      "id": 156,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/coonoor-constituency-needs-a-sustainable-development-model-that-protects-environment-ensures-livelihood/article70787272.ece",
+      "title": "Tamil Nadu Assembly election 2026: Coonoor constituency needs a sustainable development model",
+      "content": "For years, residents have demanded that a sewage treatment plant be set up to treat the town’s waste water, which flows downstream and joins the Bhavani River",
+      "excerpt": "For years, residents have demanded that a sewage treatment plant be set up to treat the town’s waste water, which flows downstream and joins the Bhavani River",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "85.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.4817773401737213
+          },
+          {
+            "label": "neutral",
+            "score": 0.2728843688964844
+          },
+          {
+            "label": "disgust",
+            "score": 0.16412964463233948
+          },
+          {
+            "label": "sadness",
+            "score": 0.04288855195045471
+          },
+          {
+            "label": "fear",
+            "score": 0.01635143719613552
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8491449356079102,
+        "emotion_confidence": 48
+      },
+      "constituency_id": null,
+      "topics": [
+        "water",
+        "healthcare",
+        "development"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T08:56:14.000Z",
+      "fetched_at": "2026-03-27T03:30:02.848Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:30:02.848Z",
+      "guid": "article-70787272",
+      "content_hash": "1bf874fa50a3e2978e4bb8bb4515a3a92c611a9e107b06cd24873afee741af30",
+      "feed_id": "hindu-news",
+      "fetch_count": 9,
+      "last_fetched_at": "2026-03-27T05:14:00.335Z"
+    },
+    {
+      "id": 158,
+      "article_url": "https://sports.ndtv.com/cricket/lucknow-super-giants-full-schedule-ipl-2026-date-time-venue-and-other-details-of-lsg-matches-11273707",
+      "title": "Lucknow Super Giants Full Schedule, IPL 2026: Date, Time, Venue And More",
+      "content": "Lucknow Super Giants, IPL 2026 Full Schedule: The Rishabh Pant-led franchise begins its campaign on April 01 against the Delhi Capitals.",
+      "excerpt": "Lucknow Super Giants, IPL 2026 Full Schedule: The Rishabh Pant-led franchise begins its campaign on April 01 against the Delhi Capitals.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "86.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.9059484601020813
+          },
+          {
+            "label": "surprise",
+            "score": 0.03875553980469704
+          },
+          {
+            "label": "joy",
+            "score": 0.021298790350556374
+          },
+          {
+            "label": "fear",
+            "score": 0.01213015802204609
+          },
+          {
+            "label": "sadness",
+            "score": 0.010964831337332726
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8609459400177002,
+        "emotion_confidence": 91
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Cricket"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T08:56:01.000Z",
+      "fetched_at": "2026-03-27T03:56:15.536Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:56:15.536Z",
+      "guid": "11273707",
+      "content_hash": "548e093d25ada5ff1f25408e2b440a5aa85b4f8a2ef7dff50557423bc509cbef",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 6,
+      "last_fetched_at": "2026-03-27T04:03:59.949Z"
+    },
+    {
+      "id": 157,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/vasan-announces-five-tmcm-candidates-releases-partys-manifesto/article70791744.ece",
+      "title": "T.N. Assembly election: Vasan announces five TMC(M) candidates, releases party’s manifesto",
+      "content": "They will contest on the BJP’s ‘Lotus’ symbol as part of the AIADMK-led National Democratic Alliance",
+      "excerpt": "They will contest on the BJP’s ‘Lotus’ symbol as part of the AIADMK-led National Democratic Alliance",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "90.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "BJP"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.8050750494003296
+          },
+          {
+            "label": "joy",
+            "score": 0.08350185304880142
+          },
+          {
+            "label": "surprise",
+            "score": 0.0416637621819973
+          },
+          {
+            "label": "anger",
+            "score": 0.03008222207427025
+          },
+          {
+            "label": "fear",
+            "score": 0.01804831437766552
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8996654152870178,
+        "emotion_confidence": 81
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T08:53:41.000Z",
+      "fetched_at": "2026-03-27T03:30:03.573Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:30:03.573Z",
+      "guid": "article-70791744",
+      "content_hash": "c3249901bee186d4bd655861fb54b0630f789802d380d38b138493ddb662ed88",
+      "feed_id": "hindu-news",
+      "fetch_count": 9,
+      "last_fetched_at": "2026-03-27T05:13:59.226Z"
+    },
+    {
+      "id": 160,
+      "article_url": "https://www.ndtvprofit.com/india/qs-world-university-rankings-2026-iit-delhi-leads-among-top-five-universities-from-india-11273068",
+      "title": "QS  World University Rankings: IIT Delhi Leads Among Top Five From India",
+      "content": "IIT Delhi tops the list at 123 worldwide (up 27 spots from rank 150 in 2025), excelling in academic reputation (67.9 out of 100)",
+      "excerpt": "IIT Delhi tops the list at 123 worldwide (up 27 spots from rank 150 in 2025), excelling in academic reputation (67.9 out of 100)",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "positive",
+      "sentiment_confidence": "71.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5100535750389099
+          },
+          {
+            "label": "surprise",
+            "score": 0.33266186714172363
+          },
+          {
+            "label": "joy",
+            "score": 0.11793553084135056
+          },
+          {
+            "label": "anger",
+            "score": 0.018343519419431686
+          },
+          {
+            "label": "sadness",
+            "score": 0.010133057832717896
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7092175483703613,
+        "emotion_confidence": 51
+      },
+      "constituency_id": null,
+      "topics": [
+        "education"
+      ],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T08:31:40.000Z",
+      "fetched_at": "2026-03-27T03:56:16.260Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:56:16.260Z",
+      "guid": "11273068",
+      "content_hash": "0e237bd888a045b6eaf24ae9e689ca3f5cbfc75e4e79212d07cb8e7474ad4b76",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 6,
+      "last_fetched_at": "2026-03-27T04:04:00.109Z"
+    },
+    {
+      "id": 154,
+      "article_url": "https://indianexpress.com/article/cities/delhi/tillu-tajpuriya-gang-two-others-arrested-for-killing-man-10604206/",
+      "title": "Main shooter of Tillu Tajpuriya gang, two others arrested for killing man in Delhi’s Bawana",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "66.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.48717620968818665
+          },
+          {
+            "label": "fear",
+            "score": 0.40192124247550964
+          },
+          {
+            "label": "disgust",
+            "score": 0.05201463773846626
+          },
+          {
+            "label": "sadness",
+            "score": 0.03956010565161705
+          },
+          {
+            "label": "neutral",
+            "score": 0.012517579831182957
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.655116081237793,
+        "emotion_confidence": 49
+      },
+      "constituency_id": 7,
+      "topics": [],
+      "keywords": [
+        "Cities",
+        "Delhi"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T07:59:16.000Z",
+      "fetched_at": "2026-03-27T02:59:31.972Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T02:59:31.972Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10604206",
+      "content_hash": "29a2789824786c786a38c58382a032c03ec539c3dfbae75f0120f2009e219949",
+      "feed_id": "ie-delhi",
+      "fetch_count": 46,
+      "last_fetched_at": "2026-03-27T16:00:01.994Z"
+    },
+    {
+      "id": 155,
+      "article_url": "https://indianexpress.com/article/india/petrol-diesel-price-today-hike-excise-duty-cut-fuel-rates-10604028/",
+      "title": "Petrol-Diesel Price Today March 27: Check city-wise fuel rates in Bengaluru, Chennai, New Delhi, Mumbai after excise cut",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "95.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.5936768651008606
+          },
+          {
+            "label": "neutral",
+            "score": 0.2272624969482422
+          },
+          {
+            "label": "anger",
+            "score": 0.11552470177412033
+          },
+          {
+            "label": "sadness",
+            "score": 0.029753930866718292
+          },
+          {
+            "label": "disgust",
+            "score": 0.01706833764910698
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.9494582414627075,
+        "emotion_confidence": 59
+      },
+      "constituency_id": 40,
+      "topics": [],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T07:49:12.000Z",
+      "fetched_at": "2026-03-27T03:00:02.503Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T03:00:02.503Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10604028",
+      "content_hash": "0b82a22d9444b3e6aa9efecce764b04e947eb91edde791d0e0e70c071e4c7d70",
+      "feed_id": "ie-india",
+      "fetch_count": 45,
+      "last_fetched_at": "2026-03-27T16:00:01.565Z"
+    },
+    {
+      "id": 149,
+      "article_url": "https://www.thehindu.com/news/national/nagaland/nagaland-assembly-refers-fnta-bill-back-to-govt/article70791549.ece",
+      "title": "Nagaland Assembly refers FNTA Bill back to govt",
+      "content": "Parliamentary Affairs Minister KG Kenye told the House that a letter from the Eastern Nagaland Legislators Union (ENLU) highlighted certain provisions missing in the Bill when compared to the Memorandum of Agreement (MoA) signed on February 5, in New Delhi, between the Centre, the State government and the Eastern Nagaland Peoples' Organisation (ENPO)",
+      "excerpt": "Parliamentary Affairs Minister KG Kenye told the House that a letter from the Eastern Nagaland Legislators Union (ENLU) highlighted certain provisions missing in the Bill when compared to the Memorandum of Agreement (MoA) signed on February 5, in New Delhi, between the Centre, the State government and the Eastern Nagaland Peoples' Organisation (ENPO)",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "89.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5864391326904297
+          },
+          {
+            "label": "sadness",
+            "score": 0.14636266231536865
+          },
+          {
+            "label": "surprise",
+            "score": 0.10054859519004822
+          },
+          {
+            "label": "disgust",
+            "score": 0.0855867937207222
+          },
+          {
+            "label": "anger",
+            "score": 0.0631520226597786
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.893578052520752,
+        "emotion_confidence": 59
+      },
+      "constituency_id": 40,
+      "topics": [],
+      "keywords": [
+        "Nagaland"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T07:17:30.000Z",
+      "fetched_at": "2026-03-27T01:54:55.539Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T01:54:55.539Z",
+      "guid": "article-70791549",
+      "content_hash": "577ae65192d32282417d141311cab2df4a6e056332ae3f2d000f6c9528a508f3",
+      "feed_id": "hindu-news",
+      "fetch_count": 18,
+      "last_fetched_at": "2026-03-27T05:13:59.538Z"
+    },
+    {
+      "id": 148,
+      "article_url": "https://www.hindustantimes.com/india-news/vegan-leather-aesthetic-look-inside-air-conditioned-vip-vvip-boats-yamuna-inspection-cleaning-delhi-bjp-101774591196753.html",
+      "title": "‘Vegan leather, aesthetic look’: Inside air-conditioned VIP boat plans for Yamuna that sparked enquiry in Delhi",
+      "content": "Following criticism of extravagant plans, the tender process for two VIP boats for inspection of river Yamuna in Delhi now stands cancelled.",
+      "excerpt": "Following criticism of extravagant plans, the tender process for two VIP boats for inspection of river Yamuna in Delhi now stands cancelled.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "50.00",
+      "sentiment_details": {
+        "method": "keyword-based-fallback",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "negative_keywords": 0,
+        "positive_keywords": 0
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T07:01:57.000Z",
+      "fetched_at": "2026-03-27T01:54:44.081Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T01:54:44.081Z",
+      "guid": "https://www.hindustantimes.com/india-news/vegan-leather-aesthetic-look-inside-air-conditioned-vip-vvip-boats-yamuna-inspection-cleaning-delhi-bjp-101774591196753.html",
+      "content_hash": "d814e2a2235538134fee165060b35f9450aabbf6e2e83690b40fb69c876a133c",
+      "feed_id": "ht-india",
+      "fetch_count": 52,
+      "last_fetched_at": "2026-03-27T16:00:02.314Z"
+    },
+    {
+      "id": 151,
+      "article_url": "https://www.ndtv.com/delhi-news/delhi-gets-unusual-rainfall-weather-body-predicts-more-showers-today-11273146",
+      "title": "Delhi Gets Unusual Rainfall, Weather Body Predicts More Showers Today",
+      "content": "According to IMD officials, the ongoing spell of unusual weather in March is linked to a series of western disturbances affecting northwest India. ",
+      "excerpt": "According to IMD officials, the ongoing spell of unusual weather in March is linked to a series of western disturbances affecting northwest India.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "77.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "fear",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "fear",
+            "score": 0.6686999797821045
+          },
+          {
+            "label": "surprise",
+            "score": 0.12366747856140137
+          },
+          {
+            "label": "neutral",
+            "score": 0.10949516296386719
+          },
+          {
+            "label": "sadness",
+            "score": 0.04279948025941849
+          },
+          {
+            "label": "anger",
+            "score": 0.022966904565691948
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.774289608001709,
+        "emotion_confidence": 67
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Delhi"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T06:40:12.000Z",
+      "fetched_at": "2026-03-27T02:30:08.631Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T02:30:08.631Z",
+      "guid": "11273146",
+      "content_hash": "0d960407550ce5f4166d045a13bd45057c1c060568348bae06da1269e92a4a4f",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 13,
+      "last_fetched_at": "2026-03-27T03:36:43.263Z"
+    },
+    {
+      "id": 146,
+      "article_url": "https://www.ndtvprofit.com/sports/delhi-capitals-at-ipl-2026-preview-full-squad-match-schedule-captain-likely-playing-xi-injured-players-and-more-11272689",
+      "title": "DC Season Preview: Full Squad, Match Schedule, Captain, Likely Playing XI | IPL 2026",
+      "content": "With Axar Patel taking over as captain, a power-packed middle-order, and a recalibrated bowling attack, Delhi Capitals will be pushing to secure a maiden IPL title.",
+      "excerpt": "With Axar Patel taking over as captain, a power-packed middle-order, and a recalibrated bowling attack, Delhi Capitals will be pushing to secure a maiden IPL title.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "82.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.8255943059921265
+          },
+          {
+            "label": "joy",
+            "score": 0.10216957330703735
+          },
+          {
+            "label": "surprise",
+            "score": 0.02778742089867592
+          },
+          {
+            "label": "anger",
+            "score": 0.017951887100934982
+          },
+          {
+            "label": "fear",
+            "score": 0.0179170873016119
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8244595527648926,
+        "emotion_confidence": 83
+      },
+      "constituency_id": null,
+      "topics": [
+        "electricity"
+      ],
+      "keywords": [
+        "Sports"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T06:27:33.000Z",
+      "fetched_at": "2026-03-27T01:30:07.624Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T01:30:07.624Z",
+      "guid": "11272689",
+      "content_hash": "ad2602806d4aab6f05d98a3a7358a0759b5fed6c35d76466b6f3f3f8e1723db7",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 7,
+      "last_fetched_at": "2026-03-27T02:00:52.812Z"
+    },
+    {
+      "id": 150,
+      "article_url": "https://www.thehindu.com/elections/kerala-assembly/kerala-polls-expelled-iuml-leader-irshad-arrested-released-on-bail-over-derogatory-remarks-against-woman-mla/article70791411.ece",
+      "title": "Kerala polls: Expelled IUML leader Irshad arrested, released on bail over derogatory remarks against woman MLA",
+      "content": "According to police, a case was registered against Irshad based on a complaint by U. Prathibha. He was taken into custody, and his arrest was recorded. As the charges invoked were bailable, he was released on bail",
+      "excerpt": "According to police, a case was registered against Irshad based on a complaint by U. Prathibha. He was taken into custody, and his arrest was recorded. As the charges invoked were bailable, he was released on bail",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "81.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.4099215269088745
+          },
+          {
+            "label": "sadness",
+            "score": 0.3368668556213379
+          },
+          {
+            "label": "anger",
+            "score": 0.0926518514752388
+          },
+          {
+            "label": "joy",
+            "score": 0.06858577579259872
+          },
+          {
+            "label": "fear",
+            "score": 0.03803415969014168
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8058419823646545,
+        "emotion_confidence": 41
+      },
+      "constituency_id": null,
+      "topics": [
+        "safety"
+      ],
+      "keywords": [
+        "Kerala"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T06:21:35.000Z",
+      "fetched_at": "2026-03-27T01:54:56.425Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T01:54:56.425Z",
+      "guid": "article-70791411",
+      "content_hash": "992407df440f9a8ea817d553bfdb1114b4179805972ec8347c4fbd6f327c3f49",
+      "feed_id": "hindu-news",
+      "fetch_count": 18,
+      "last_fetched_at": "2026-03-27T05:14:00.640Z"
+    },
+    {
+      "id": 147,
+      "article_url": "https://www.ndtv.com/auto/gomechanic-broadens-roadside-repair-network-across-india-11273010",
+      "title": "GoMechanic Broadens Roadside Repair Network Across India",
+      "content": "GoMechanic is now providing services in Mumbai, Pune, Delhi NCR, Bengaluru, Hyderabad, Kolkata, Amritsar, Jaipur, and Ahmedabad.",
+      "excerpt": "GoMechanic is now providing services in Mumbai, Pune, Delhi NCR, Bengaluru, Hyderabad, Kolkata, Amritsar, Jaipur, and Ahmedabad.",
+      "source_name": "NDTV - Latest News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "65.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.9243876338005066
+          },
+          {
+            "label": "surprise",
+            "score": 0.04056001454591751
+          },
+          {
+            "label": "joy",
+            "score": 0.015470831654965878
+          },
+          {
+            "label": "sadness",
+            "score": 0.009036918170750141
+          },
+          {
+            "label": "anger",
+            "score": 0.004131017718464136
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.64964759349823,
+        "emotion_confidence": 92
+      },
+      "constituency_id": null,
+      "topics": [
+        "transport"
+      ],
+      "keywords": [
+        "News"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T06:03:50.000Z",
+      "fetched_at": "2026-03-27T01:30:08.568Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T01:30:08.568Z",
+      "guid": "11273010",
+      "content_hash": "bc4d7b1c81ee0e9a6c506cbf823fab1b6fe0cd37511d4ea19008fa299743e5a7",
+      "feed_id": "ndtv-latest",
+      "fetch_count": 7,
+      "last_fetched_at": "2026-03-27T02:00:53.032Z"
+    },
+    {
+      "id": 142,
+      "article_url": "https://www.thehindu.com/elections/kerala-assembly/kerala-assembly-elections-congress-expels-rebel-kpcc-member-in-taliparamba/article70791332.ece",
+      "title": "Kerala Assembly elections: Congress expels rebel KPCC member in Taliparamba",
+      "content": "Koyyam Janardhanan had openly opposed the UDF’s decision to support T.K. Govindan, a former CPI(M) leader contesting as an Independent with UDF backing in Taliparamba",
+      "excerpt": "Koyyam Janardhanan had openly opposed the UDF’s decision to support T.K. Govindan, a former CPI(M) leader contesting as an Independent with UDF backing in Taliparamba",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "52.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [
+            "CONGRESS"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.7024402022361755
+          },
+          {
+            "label": "disgust",
+            "score": 0.22049716114997864
+          },
+          {
+            "label": "neutral",
+            "score": 0.0477362796664238
+          },
+          {
+            "label": "sadness",
+            "score": 0.012156456708908081
+          },
+          {
+            "label": "fear",
+            "score": 0.012011758983135223
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5185624361038208,
+        "emotion_confidence": 70
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Kerala"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T05:53:45.000Z",
+      "fetched_at": "2026-03-27T00:27:30.655Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:30.655Z",
+      "guid": "article-70791332",
+      "content_hash": "f78ae66ccfe3a586c4ac68582991cab8263129b8786778ab0c577fa45ad6a355",
+      "feed_id": "hindu-news",
+      "fetch_count": 19,
+      "last_fetched_at": "2026-03-27T05:14:00.793Z"
+    },
+    {
+      "id": 143,
+      "article_url": "https://www.thehindu.com/elections/assembly-elections-kerala-assam-tamil-nadu-west-bengal-puducherry-2026-live/article70790956.ece",
+      "title": "Assembly Elections LIVE: Former BJP T.N. president Annamalai unhappy with constituencies allocated by AIADMK",
+      "content": "A Trinamool Congress worker has been shot dead in Kolkata ahead of the West Bengal Assembly elections; Kolkata Police have arrested four people in connection with the killing",
+      "excerpt": "A Trinamool Congress worker has been shot dead in Kolkata ahead of the West Bengal Assembly elections; Kolkata Police have arrested four people in connection with the killing",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "73.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "sadness",
+        "entities": {
+          "parties": [
+            "BJP",
+            "CONGRESS"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "sadness",
+            "score": 0.7138780951499939
+          },
+          {
+            "label": "anger",
+            "score": 0.2192787379026413
+          },
+          {
+            "label": "fear",
+            "score": 0.03767198696732521
+          },
+          {
+            "label": "surprise",
+            "score": 0.00943966768682003
+          },
+          {
+            "label": "neutral",
+            "score": 0.008741463534533978
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7332125306129456,
+        "emotion_confidence": 71
+      },
+      "constituency_id": null,
+      "topics": [
+        "safety"
+      ],
+      "keywords": [
+        "Elections"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T05:52:02.000Z",
+      "fetched_at": "2026-03-27T00:27:31.535Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:31.535Z",
+      "guid": "article-70790956",
+      "content_hash": "aa6c83fce686982fd28befffcbede1a4096eb60b67b285ce1388cf345767d265",
+      "feed_id": "hindu-news",
+      "fetch_count": 29,
+      "last_fetched_at": "2026-03-27T13:47:35.297Z"
+    },
+    {
+      "id": 141,
+      "article_url": "https://indianexpress.com/article/india/gold-rate-today-march-27-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10603895/",
+      "title": "Gold Rate Today, March 27: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "95.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.7013981938362122
+          },
+          {
+            "label": "fear",
+            "score": 0.19980604946613312
+          },
+          {
+            "label": "anger",
+            "score": 0.04119081050157547
+          },
+          {
+            "label": "surprise",
+            "score": 0.030663440003991127
+          },
+          {
+            "label": "disgust",
+            "score": 0.009411176666617393
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.9485482573509216,
+        "emotion_confidence": 70
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "India"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T05:25:30.000Z",
+      "fetched_at": "2026-03-27T00:27:25.830Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:25.830Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10603895",
+      "content_hash": "530970e0e4c426d5694588e37055186cfaccdde32dfb63355dca26afcd1d1115",
+      "feed_id": "ie-india",
+      "fetch_count": 53,
+      "last_fetched_at": "2026-03-27T16:00:01.733Z"
+    },
+    {
+      "id": 138,
+      "article_url": "https://www.hindustantimes.com/india-news/petrol-price-today-in-delhi-check-new-fuel-rates-in-national-capital-101774587952405.html",
+      "title": "Petrol price today in Delhi: Check new fuel rates in national capital",
+      "content": "The petrol price in Delhi stands at  ₹94.77/ litre, unchanged from the previous day. Similarly, diesel prices have remained stable today compared to yesterday.",
+      "excerpt": "The petrol price in Delhi stands at  ₹94.77/ litre, unchanged from the previous day. Similarly, diesel prices have remained stable today compared to yesterday.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "89.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.9109121561050415
+          },
+          {
+            "label": "surprise",
+            "score": 0.04658142104744911
+          },
+          {
+            "label": "fear",
+            "score": 0.011693988926708698
+          },
+          {
+            "label": "anger",
+            "score": 0.011600706726312637
+          },
+          {
+            "label": "sadness",
+            "score": 0.009945878759026527
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8852401375770569,
+        "emotion_confidence": 91
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T05:11:19.000Z",
+      "fetched_at": "2026-03-27T00:27:21.194Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:21.194Z",
+      "guid": "https://www.hindustantimes.com/india-news/petrol-price-today-in-delhi-check-new-fuel-rates-in-national-capital-101774587952405.html",
+      "content_hash": "95c677a5a18fab46a1ce86db3ca2c8fe5487166420df4619da37cd930b6f8940",
+      "feed_id": "ht-india",
+      "fetch_count": 53,
+      "last_fetched_at": "2026-03-27T16:00:02.479Z"
+    },
+    {
+      "id": 180,
+      "article_url": "https://www.hindustantimes.com/india-news/pm-modi-meet-with-cms-live-updates-chief-ministers-meeting-west-asia-conflict-us-iran-war-israel-parliament-101774577809534.html",
+      "title": "India fuel crisis live updates: Govt institute in Delhi sends students home; PM holds meeting with CMs",
+      "content": "PM Modi's meet with CMs LIVE updates: Prime Minister Narendra Modi is charing the virtual meet with chief ministers, except those from poll-bound states, to review their preparedness and plans in light of the ongoing war in West Asia.",
+      "excerpt": "PM Modi's meet with CMs LIVE updates: Prime Minister Narendra Modi is charing the virtual meet with chief ministers, except those from poll-bound states, to review their preparedness and plans in light of the ongoing war in West Asia.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "62.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [
+            "Modi",
+            "Narendra Modi"
+          ],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5332592129707336
+          },
+          {
+            "label": "fear",
+            "score": 0.16738367080688477
+          },
+          {
+            "label": "surprise",
+            "score": 0.12435758113861084
+          },
+          {
+            "label": "joy",
+            "score": 0.07579915970563889
+          },
+          {
+            "label": "anger",
+            "score": 0.04735950008034706
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.6221491098403931,
+        "emotion_confidence": 53
+      },
+      "constituency_id": null,
+      "topics": [
+        "education"
+      ],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T03:12:18.000Z",
+      "fetched_at": "2026-03-27T10:44:58.026Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T10:44:58.026Z",
+      "guid": "https://www.hindustantimes.com/india-news/pm-modi-meet-with-cms-live-updates-chief-ministers-meeting-west-asia-conflict-us-iran-war-israel-parliament-101774577809534.html",
+      "content_hash": "5b7fac0df953d196c81d196b896535f3f3e0cf320309481d3e7a9dbc3a164093",
+      "feed_id": "ht-india",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 136,
+      "article_url": "https://indianexpress.com/article/cities/delhi/loni-indias-most-polluted-citydelhi-noida-ghaziabadtoxic-air-list-10603669/",
+      "title": "Loni India’s most polluted city in 2025; Delhi, Noida, Ghaziabad dominate region’s toxic air list",
+      "content": "",
+      "excerpt": null,
+      "source_name": "Indian Express - Delhi",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "negative",
+      "sentiment_confidence": "80.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "disgust",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "disgust",
+            "score": 0.8042461276054382
+          },
+          {
+            "label": "anger",
+            "score": 0.05854874476790428
+          },
+          {
+            "label": "sadness",
+            "score": 0.05141454190015793
+          },
+          {
+            "label": "neutral",
+            "score": 0.05062737688422203
+          },
+          {
+            "label": "fear",
+            "score": 0.029762275516986847
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7971081733703613,
+        "emotion_confidence": 80
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Cities",
+        "Delhi"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T02:37:46.000Z",
+      "fetched_at": "2026-03-27T00:27:13.614Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:13.614Z",
+      "guid": "https://indianexpress.com/?post_type=article&p=10603669",
+      "content_hash": "424ce7f6af14ca0449ddd5167cef33d10e95a7190763e32c0cd25a26c19f5e72",
+      "feed_id": "ie-delhi",
+      "fetch_count": 54,
+      "last_fetched_at": "2026-03-27T16:00:02.145Z"
+    },
+    {
+      "id": 139,
+      "article_url": "https://www.hindustantimes.com/india-news/ensure-4-vip-tickets-per-mla-in-ipl-matches-speaker-to-k-taka-govt-101774552807844.html",
+      "title": "Ensure 4 VIP tickets per MLA in IPL matches: Speaker to Karnataka govt",
+      "content": "Karnataka's Speaker directs the government to provide MLAs with four VIP IPL tickets amid complaints of inadequate seating and ticket access.",
+      "excerpt": "Karnataka's Speaker directs the government to provide MLAs with four VIP IPL tickets amid complaints of inadequate seating and ticket access.",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "89.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.45697933435440063
+          },
+          {
+            "label": "neutral",
+            "score": 0.3103810250759125
+          },
+          {
+            "label": "sadness",
+            "score": 0.1171162873506546
+          },
+          {
+            "label": "disgust",
+            "score": 0.05662253871560097
+          },
+          {
+            "label": "fear",
+            "score": 0.0406600683927536
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8925555944442749,
+        "emotion_confidence": 46
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T01:08:03.000Z",
+      "fetched_at": "2026-03-27T00:27:22.194Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:22.194Z",
+      "guid": "https://www.hindustantimes.com/india-news/ensure-4-vip-tickets-per-mla-in-ipl-matches-speaker-to-k-taka-govt-101774552807844.html",
+      "content_hash": "476a0407663c8c064706f974bd8eefa3c7643d7c0e0205ba8406c5ded7d0ca7e",
+      "feed_id": "ht-india",
+      "fetch_count": 53,
+      "last_fetched_at": "2026-03-27T16:00:02.657Z"
+    },
+    {
+      "id": 140,
+      "article_url": "https://www.hindustantimes.com/india-news/pdp-mla-s-bill-seeks-16-new-districts-in-jk-101774552207297.html",
+      "title": "PDP MLA’s bill seeks 16 new districts in J&K",
+      "content": "A PDP bill proposing 16 new districts and two divisions in Jammu and Kashmir faces backlash from NC and BJP, calling it a \"sabotage bill\".",
+      "excerpt": "A PDP bill proposing 16 new districts and two divisions in Jammu and Kashmir faces backlash from NC and BJP, calling it a \"sabotage bill\".",
+      "source_name": "Hindustan Times - India",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "62.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "anger",
+        "entities": {
+          "parties": [
+            "BJP"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "anger",
+            "score": 0.9181848168373108
+          },
+          {
+            "label": "disgust",
+            "score": 0.0355764701962471
+          },
+          {
+            "label": "neutral",
+            "score": 0.023004507645964622
+          },
+          {
+            "label": "fear",
+            "score": 0.015870854258537292
+          },
+          {
+            "label": "surprise",
+            "score": 0.004078797530382872
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.6195094585418701,
+        "emotion_confidence": 92
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "india-news"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T00:38:03.000Z",
+      "fetched_at": "2026-03-27T00:27:23.094Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:23.094Z",
+      "guid": "https://www.hindustantimes.com/india-news/pdp-mla-s-bill-seeks-16-new-districts-in-jk-101774552207297.html",
+      "content_hash": "68fd6125617967b9771914ca4b93cdde1d5e1460aca6a4fb2524d579189107f7",
+      "feed_id": "ht-india",
+      "fetch_count": 53,
+      "last_fetched_at": "2026-03-27T16:00:02.814Z"
+    },
+    {
+      "id": 144,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/edappadi-palaniswami-fights-political-reputation-of-becoming-tamil-nadus-nitish-kumar-subject-to-bjp-whims/article70788391.ece",
+      "title": "Tamil Nadu’s Nitish Kumar or assertive chief? Edappadi Palaniswami confronts a battle of perceptions",
+      "content": "DMK claims AIADMK is subservient to the Modi government, framing the Assembly election as Tamil Nadu vs Delhi; BJP leaders avoid naming Mr. Palaniswami as NDA’s CM face, but he asserts himself in seat-sharing announcements",
+      "excerpt": "DMK claims AIADMK is subservient to the Modi government, framing the Assembly election as Tamil Nadu vs Delhi; BJP leaders avoid naming Mr. Palaniswami as NDA’s CM face, but he asserts himself in seat-sharing announcements",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "85.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "BJP"
+          ],
+          "politicians": [
+            "Modi"
+          ],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.8619330525398254
+          },
+          {
+            "label": "disgust",
+            "score": 0.06274242699146271
+          },
+          {
+            "label": "anger",
+            "score": 0.03869875520467758
+          },
+          {
+            "label": "fear",
+            "score": 0.014255830086767673
+          },
+          {
+            "label": "sadness",
+            "score": 0.013782802037894726
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8502875566482544,
+        "emotion_confidence": 86
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-26T21:23:46.000Z",
+      "fetched_at": "2026-03-27T00:27:33.035Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:33.035Z",
+      "guid": "article-70788391",
+      "content_hash": "8dac093b3da003ba3da6c6fdddbf092b7cb6b9d94a092cd6105dee3714519029",
+      "feed_id": "hindu-news",
+      "fetch_count": 6,
+      "last_fetched_at": "2026-03-27T02:02:02.357Z"
+    },
+    {
+      "id": 145,
+      "article_url": "https://www.thehindu.com/news/national/bihar/bihar-will-remain-indebted-to-nitish-kumar-for-building-a-new-bihar-nitin-nabin/article70788368.ece",
+      "title": "Bihar will remain indebted to Nitish Kumar for building a ‘New Bihar’: Nitin Nabin",
+      "content": "Mr. Nabin, who is also going to Rajya Sabha along with Mr. Kumar announced that it might be his final official government engagement as an MLA",
+      "excerpt": "Mr. Nabin, who is also going to Rajya Sabha along with Mr. Kumar announced that it might be his final official government engagement as an MLA",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "56.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5064226388931274
+          },
+          {
+            "label": "surprise",
+            "score": 0.21275591850280762
+          },
+          {
+            "label": "sadness",
+            "score": 0.14755360782146454
+          },
+          {
+            "label": "joy",
+            "score": 0.05781101807951927
+          },
+          {
+            "label": "fear",
+            "score": 0.05184974521398544
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.5596857666969299,
+        "emotion_confidence": 51
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Bihar"
+      ],
+      "entities": null,
+      "published_at": "2026-03-26T20:18:04.000Z",
+      "fetched_at": "2026-03-27T00:27:33.930Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T00:27:33.930Z",
+      "guid": "article-70788368",
+      "content_hash": "3c7bfed97e24e2aacf957427f00a4317a404ad055416cd4c69133cffc844cbea",
+      "feed_id": "hindu-news",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    }
+  ],
+  "pagination": {
+    "total": 186,
+    "limit": 50,
+    "offset": 0,
+    "hasMore": true
+  }
+}

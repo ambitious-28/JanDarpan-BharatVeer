@@ -1,0 +1,32 @@
+{
+  "1": {
+    "success": true,
+    "negative": [],
+    "positive": []
+  },
+  "10": {
+    "success": true,
+    "negative": [],
+    "positive": []
+  },
+  "20": {
+    "success": true,
+    "negative": [],
+    "positive": []
+  },
+  "40": {
+    "success": true,
+    "negative": [],
+    "positive": [
+      {
+        "issue": "development",
+        "percentage": 100
+      }
+    ]
+  },
+  "60": {
+    "success": true,
+    "negative": [],
+    "positive": []
+  }
+}

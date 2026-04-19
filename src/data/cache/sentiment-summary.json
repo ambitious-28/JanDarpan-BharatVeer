@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "timeframe": "24 hours",
+  "summary": {
+    "total_articles": 58,
+    "positive_pct": "3.45",
+    "neutral_pct": "82.76",
+    "negative_pct": "13.79",
+    "avg_confidence": "78.84",
+    "source_count": 5,
+    "constituency_count": 2
+  }
+}

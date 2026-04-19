@@ -1,0 +1,391 @@
+{
+  "success": true,
+  "articles": [
+    {
+      "id": 193,
+      "article_url": "https://www.thehindu.com/elections/west-bengal-assembly/quirky-campaign-tactics-mark-west-bengal-assembly-election-push/article70792649.ece",
+      "title": "Candidates take offbeat route to connect with voters in Bengal",
+      "content": "From kitchen visits to barber shop stunts, candidates across parties attempt unconventional voter connect ahead of the West Bengal Legislative Assembly election",
+      "excerpt": "From kitchen visits to barber shop stunts, candidates across parties attempt unconventional voter connect ahead of the West Bengal Legislative Assembly election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "89.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.5522369742393494
+          },
+          {
+            "label": "surprise",
+            "score": 0.23134325444698334
+          },
+          {
+            "label": "joy",
+            "score": 0.0948827937245369
+          },
+          {
+            "label": "fear",
+            "score": 0.07677781581878662
+          },
+          {
+            "label": "anger",
+            "score": 0.02972516603767872
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8873207569122314,
+        "emotion_confidence": 55
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "West Bengal"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T20:05:57.000Z",
+      "fetched_at": "2026-03-27T15:54:07.450Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T15:54:07.450Z",
+      "guid": "article-70792649",
+      "content_hash": "029632f6a09e0fbc575dfea2203cc1e14d222ebd0d9ff8f0483ccc8a9d78b376",
+      "feed_id": "hindu-news",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 190,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-ec-orders-state-government-to-post-new-sps-for-4-districts-including-kancheepuram/article70793214.ece",
+      "title": "T.N. Assembly election: EC orders State government to post new SPs for 4 districts, including Kancheepuram",
+      "content": "It adds that the officers transferred out must not be posted in any poll-related posts till the completion of the election",
+      "excerpt": "It adds that the officers transferred out must not be posted in any poll-related posts till the completion of the election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "79.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "INC"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.6748959422111511
+          },
+          {
+            "label": "sadness",
+            "score": 0.13320131599903107
+          },
+          {
+            "label": "anger",
+            "score": 0.08323541283607483
+          },
+          {
+            "label": "disgust",
+            "score": 0.04238536208868027
+          },
+          {
+            "label": "surprise",
+            "score": 0.035680245608091354
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.7896701693534851,
+        "emotion_confidence": 67
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:42:01.000Z",
+      "fetched_at": "2026-03-27T14:20:39.969Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:39.969Z",
+      "guid": "article-70793214",
+      "content_hash": "da7f47adff66ac4d9b4bdb0b9b7f136d493d4cf80e4b97063f9b09eae1a602d3",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:07.664Z"
+    },
+    {
+      "id": 191,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-negotiations-with-dmk-to-identify-constituencies-for-vck-completed-says-thirumavalavan/article70793282.ece",
+      "title": "T.N. Assembly election: negotiations with DMK to identify constituencies for VCK completed, says Thirumavalavan",
+      "content": "He says the constituencies allotted to his party will be announced soon",
+      "excerpt": "He says the constituencies allotted to his party will be announced soon",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "88.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.4448915421962738
+          },
+          {
+            "label": "joy",
+            "score": 0.431928426027298
+          },
+          {
+            "label": "surprise",
+            "score": 0.09342079609632492
+          },
+          {
+            "label": "sadness",
+            "score": 0.012267366982996464
+          },
+          {
+            "label": "anger",
+            "score": 0.009993044659495354
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8759623765945435,
+        "emotion_confidence": 44
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:42:00.000Z",
+      "fetched_at": "2026-03-27T14:20:40.671Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:40.671Z",
+      "guid": "article-70793282",
+      "content_hash": "1102d8e53c30d14a8df0656d5af0a4c5eb30a1110efc85cb709bd9e6b9e04d2f",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:07.854Z"
+    },
+    {
+      "id": 194,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-aiadmk-fields-new-face-in-sengottaiyans-stronghold-of-gobichettipalayam/article70792631.ece",
+      "title": "T.N. Assembly election: AIADMK fields new face in Sengottaiyan’s stronghold of Gobichettipalayam",
+      "content": "V.B. Prabhu, who joined the party in 2002, rose through the ranks to serve as deputy secretary of the party’s student wing for a decade. Over the past six months, he was the West Union secretary in the constituency",
+      "excerpt": "V.B. Prabhu, who joined the party in 2002, rose through the ranks to serve as deputy secretary of the party’s student wing for a decade. Over the past six months, he was the West Union secretary in the constituency",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "87.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.754400372505188
+          },
+          {
+            "label": "joy",
+            "score": 0.07557094097137451
+          },
+          {
+            "label": "fear",
+            "score": 0.0654384046792984
+          },
+          {
+            "label": "disgust",
+            "score": 0.04813075065612793
+          },
+          {
+            "label": "anger",
+            "score": 0.02298928052186966
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8684356212615967,
+        "emotion_confidence": 75
+      },
+      "constituency_id": null,
+      "topics": [
+        "education"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:33:26.000Z",
+      "fetched_at": "2026-03-27T15:54:08.765Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T15:54:08.765Z",
+      "guid": "article-70792631",
+      "content_hash": "3e27d7f759a067f35f0542b94f35fadb1dd10b6916f56efcf0cec921df8e9f0c",
+      "feed_id": "hindu-news",
+      "fetch_count": 1,
+      "last_fetched_at": null
+    },
+    {
+      "id": 192,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tn-assembly-election-aiadmk-releases-second-list-of-candidates-retains-30-sitting-legislators/article70793449.ece",
+      "title": "T.N. Assembly election: AIADMK releases second list of candidates, retains 30 sitting legislators",
+      "content": "Prominent among those who did not figure in the list are former Ministers V. Saroja, V.M. Rajalakshmi, Vaigaichelvan, and ‘Mafoi’ K. Pandiarajan, all of whom lost in the 2021 election",
+      "excerpt": "Prominent among those who did not figure in the list are former Ministers V. Saroja, V.M. Rajalakshmi, Vaigaichelvan, and ‘Mafoi’ K. Pandiarajan, all of whom lost in the 2021 election",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "80.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.44732189178466797
+          },
+          {
+            "label": "sadness",
+            "score": 0.339813232421875
+          },
+          {
+            "label": "surprise",
+            "score": 0.11309891939163208
+          },
+          {
+            "label": "anger",
+            "score": 0.04065284878015518
+          },
+          {
+            "label": "disgust",
+            "score": 0.023481188341975212
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8041744232177734,
+        "emotion_confidence": 45
+      },
+      "constituency_id": null,
+      "topics": [
+        "water"
+      ],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:31:46.000Z",
+      "fetched_at": "2026-03-27T14:20:41.377Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T14:20:41.377Z",
+      "guid": "article-70793449",
+      "content_hash": "766a94e9c5669f07fd9883cff0a149f1270f16cd82c4d9c6f49c765b9fb824cb",
+      "feed_id": "hindu-news",
+      "fetch_count": 2,
+      "last_fetched_at": "2026-03-27T15:54:08.965Z"
+    },
+    {
+      "id": 189,
+      "article_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/2026-tamil-nadu-assembly-election-will-be-a-close-battle-says-p-chidambaram/article70791976.ece",
+      "title": "2026 Tamil Nadu Assembly election will be a close battle, says P. Chidambaram",
+      "content": "Congress leader P. Chidambaram says 2026 Tamil Nadu Assembly election will not be one-sided like 2024 Lok Sabha polls; rules out inevitability of coalition government",
+      "excerpt": "Congress leader P. Chidambaram says 2026 Tamil Nadu Assembly election will not be one-sided like 2024 Lok Sabha polls; rules out inevitability of coalition government",
+      "source_name": "The Hindu - News",
+      "source_type": "RSS",
+      "author": null,
+      "sentiment": "neutral",
+      "sentiment_confidence": "83.00",
+      "sentiment_details": {
+        "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "method": "huggingface",
+        "emotion": "neutral",
+        "entities": {
+          "parties": [
+            "CONGRESS"
+          ],
+          "politicians": [],
+          "constituencies": []
+        },
+        "all_emotions": [
+          {
+            "label": "neutral",
+            "score": 0.7618348002433777
+          },
+          {
+            "label": "fear",
+            "score": 0.13444191217422485
+          },
+          {
+            "label": "surprise",
+            "score": 0.03647635504603386
+          },
+          {
+            "label": "sadness",
+            "score": 0.029767373576760292
+          },
+          {
+            "label": "joy",
+            "score": 0.020073534920811653
+          }
+        ],
+        "is_multilingual": false,
+        "sentiment_score": 0.8316709399223328,
+        "emotion_confidence": 76
+      },
+      "constituency_id": null,
+      "topics": [],
+      "keywords": [
+        "Tamil Nadu"
+      ],
+      "entities": null,
+      "published_at": "2026-03-27T19:11:17.000Z",
+      "fetched_at": "2026-03-27T13:47:34.758Z",
+      "analyzed_at": null,
+      "created_at": "2026-03-27T13:47:34.758Z",
+      "guid": "article-70791976",
+      "content_hash": "d3a97247c4f33880e94281fc7564da4a2082b292bb9d7c7b2d3091e4d8ab81b8",
+      "feed_id": "hindu-news",
+      "fetch_count": 3,
+      "last_fetched_at": "2026-03-27T15:54:09.165Z"
+    }
+  ],
+  "pagination": {
+    "total": 186,
+    "limit": 6,
+    "offset": 0,
+    "hasMore": true
+  }
+}

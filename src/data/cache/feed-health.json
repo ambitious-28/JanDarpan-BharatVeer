@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "feeds": [
+    {
+      "id": "toi-politics",
+      "name": "Times of India - Politics",
+      "enabled": false,
+      "status": "healthy",
+      "lastFetchAt": null,
+      "consecutiveFailures": 0,
+      "stats": {}
+    },
+    {
+      "id": "toi-delhi",
+      "name": "Times of India - Delhi",
+      "enabled": false,
+      "status": "healthy",
+      "lastFetchAt": null,
+      "consecutiveFailures": 0,
+      "stats": {}
+    },
+    {
+      "id": "ndtv-latest",
+      "name": "NDTV - Latest News",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:00.613Z",
+      "lastFetchDuration": 596,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 20,
+        "newArticles": 0,
+        "duplicates": 0,
+        "filtered": 20,
+        "errors": 0
+      }
+    },
+    {
+      "id": "ndtv-india",
+      "name": "NDTV - India News",
+      "enabled": false,
+      "status": "healthy",
+      "lastFetchAt": null,
+      "consecutiveFailures": 0,
+      "stats": {}
+    },
+    {
+      "id": "ie-politics",
+      "name": "Indian Express - Politics",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:00.628Z",
+      "lastFetchDuration": 608,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 6,
+        "newArticles": 0,
+        "duplicates": 1,
+        "filtered": 5,
+        "errors": 0
+      }
+    },
+    {
+      "id": "ie-delhi",
+      "name": "Indian Express - Delhi",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:04.902Z",
+      "lastFetchDuration": 4882,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 200,
+        "newArticles": 0,
+        "duplicates": 21,
+        "filtered": 179,
+        "errors": 0
+      }
+    },
+    {
+      "id": "ie-india",
+      "name": "Indian Express - India",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:04.295Z",
+      "lastFetchDuration": 4274,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 200,
+        "newArticles": 0,
+        "duplicates": 18,
+        "filtered": 182,
+        "errors": 0
+      }
+    },
+    {
+      "id": "ht-delhi",
+      "name": "Hindustan Times - Delhi",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:00.408Z",
+      "lastFetchDuration": 387,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 0,
+        "newArticles": 0,
+        "duplicates": 0,
+        "filtered": 0,
+        "errors": 0
+      }
+    },
+    {
+      "id": "ht-india",
+      "name": "Hindustan Times - India",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:30:03.472Z",
+      "lastFetchDuration": 3450,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 100,
+        "newArticles": 0,
+        "duplicates": 15,
+        "filtered": 85,
+        "errors": 0
+      }
+    },
+    {
+      "id": "hindu-news",
+      "name": "The Hindu - News",
+      "enabled": true,
+      "status": "healthy",
+      "lastFetchAt": "2026-03-27T21:24:09.370Z",
+      "lastFetchDuration": 9276,
+      "consecutiveFailures": 0,
+      "stats": {
+        "totalItems": 60,
+        "newArticles": 2,
+        "duplicates": 5,
+        "filtered": 53,
+        "errors": 0
+      }
+    }
+  ],
+  "overall_status": "healthy"
+}

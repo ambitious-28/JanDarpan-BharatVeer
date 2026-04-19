@@ -1,0 +1,324 @@
+{
+  "success": true,
+  "query": "BJP rally",
+  "total_matches": 156,
+  "emotions": [
+    {
+      "emotion": "neutral",
+      "count": 93,
+      "percentage": 60,
+      "avg_confidence": 57
+    },
+    {
+      "emotion": "fear",
+      "count": 34,
+      "percentage": 22,
+      "avg_confidence": 69
+    },
+    {
+      "emotion": "anger",
+      "count": 15,
+      "percentage": 10,
+      "avg_confidence": 59
+    },
+    {
+      "emotion": "sadness",
+      "count": 6,
+      "percentage": 4,
+      "avg_confidence": 81
+    },
+    {
+      "emotion": "joy",
+      "count": 5,
+      "percentage": 3,
+      "avg_confidence": 56
+    },
+    {
+      "emotion": "surprise",
+      "count": 2,
+      "percentage": 1,
+      "avg_confidence": 48
+    },
+    {
+      "emotion": "disgust",
+      "count": 1,
+      "percentage": 1,
+      "avg_confidence": 30
+    }
+  ],
+  "dominant_emotion": "neutral",
+  "sentiment_breakdown": {
+    "positive": 22,
+    "neutral": 42,
+    "negative": 35
+  },
+  "sample_content": [
+    {
+      "text": "Tamil Nadu Assembly election 2026: Voters’ awareness rally held in Cuddalore",
+      "emotion": "fear",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-2026-voters-awareness-rally-held-in-cuddalore/article70792102.ece",
+      "date": "2026-03-27T15:50:40.000Z"
+    },
+    {
+      "text": "Watch: Kasaragod decides three-way battle: Kerala Elections 2026",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/videos/watch-kasaragod-decides-three-way-battle-kerala-elections-2026/article70792036.ece",
+      "date": "2026-03-27T10:04:50.000Z"
+    },
+    {
+      "text": "Assembly Elections LIVE: Former BJP T.N. president Annamalai unhappy with constituencies allocated by AIADMK",
+      "emotion": "sadness",
+      "sentiment": "negative",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/assembly-elections-kerala-assam-tamil-nadu-west-bengal-puducherry-2026-live/article70790956.ece",
+      "date": "2026-03-27T05:52:02.000Z"
+    },
+    {
+      "text": "PDP MLA’s bill seeks 16 new districts in J&K",
+      "emotion": "anger",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/pdp-mla-s-bill-seeks-16-new-districts-in-jk-101774552207297.html",
+      "date": "2026-03-27T00:38:03.000Z"
+    },
+    {
+      "text": "BJP Gundaraj Hatao Desh Bachao",
+      "emotion": "joy",
+      "sentiment": "neutral",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=_BJyj7mVOkE&lc=UgyzPcJNKVX5AJd6v_h4AaABAg",
+      "date": "2026-03-27T07:45:59.000Z"
+    },
+    {
+      "text": "who are you mr verma ? now who is living in this place maybe your party BJP !",
+      "emotion": "surprise",
+      "sentiment": "neutral",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=6dtE0wmrH9U&lc=Ugx73VEpGhyCZgVsRQ94AaABAg",
+      "date": "2026-03-26T17:34:52.000Z"
+    },
+    {
+      "text": "Shame bjp",
+      "emotion": "disgust",
+      "sentiment": "positive",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=y1R8GfChzB8&lc=UgxIR25s0izszA8tTbp4AaABAg",
+      "date": "2026-03-20T16:59:23.000Z"
+    },
+    {
+      "text": "‘MLAs have the right’: Shivakumar backs cross-party demand for free IPL tickets, takes ‘gyaan’ dig at BJP's Surya",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/mlas-have-the-right-shivakumar-backs-cross-party-demand-for-free-ipl-tickets-takes-gyaan-dig-at-bjps-surya-101774601672839.html",
+      "date": "2026-03-27T09:21:22.000Z"
+    },
+    {
+      "text": "T.N. Assembly election: Vasan announces five TMC(M) candidates, releases party’s manifesto",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/vasan-announces-five-tmcm-candidates-releases-partys-manifesto/article70791744.ece",
+      "date": "2026-03-27T08:53:41.000Z"
+    },
+    {
+      "text": "Tamil Nadu’s Nitish Kumar or assertive chief? Edappadi Palaniswami confronts a battle of perceptions",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/edappadi-palaniswami-fights-political-reputation-of-becoming-tamil-nadus-nitish-kumar-subject-to-bjp-whims/article70788391.ece",
+      "date": "2026-03-26T21:23:46.000Z"
+    }
+  ],
+  "source_breakdown": {
+    "news": 19,
+    "youtube": 137,
+    "twitter": 0,
+    "instagram": 0
+  },
+  "period": "30d",
+  "sentiment_score": 392,
+  "score_label": "Negative Public Sentiment",
+  "sentiment_before": {
+    "positive": 19,
+    "neutral": 42,
+    "negative": 38
+  },
+  "sentiment_after": {
+    "positive": 26,
+    "neutral": 42,
+    "negative": 32
+  },
+  "earlier_evidence": {
+    "mention_count": 78,
+    "sentiment": {
+      "positive": 19,
+      "neutral": 42,
+      "negative": 38
+    },
+    "source_breakdown": {
+      "news": 2,
+      "youtube": 76,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "DELHI KO BARBAD KAR DIYA BJP MODI VOTE VOTE CHORI KI SARKAR NA.????",
+        "sentiment": "negative",
+        "source": "youtube",
+        "date": "2026-03-24T12:32:05.000Z"
+      },
+      {
+        "text": "Delhi me hamesa Kejriwal rahe to accha hai bjp ko kin logo ne diya muje bhi nahi pata😅",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-24T11:46:40.000Z"
+      },
+      {
+        "text": "This is not the real bjp that led by atal bihari vajpayee ji......modi ji has changed it,now the party led by only 2 people -Amit Shah and modi ji",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-24T11:18:59.000Z"
+      },
+      {
+        "text": "Eci bjp ke pocket mein hai ab koi kuch nhi kr skta",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-24T10:35:46.000Z"
+      },
+      {
+        "text": "Gali gali main shor hai BJP party chor hai 😂",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-24T10:24:10.000Z"
+      }
+    ]
+  },
+  "recent_evidence": {
+    "mention_count": 78,
+    "sentiment": {
+      "positive": 26,
+      "neutral": 42,
+      "negative": 32
+    },
+    "source_breakdown": {
+      "news": 17,
+      "youtube": 61,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "Tamil Nadu Assembly election 2026: Voters’ awareness rally held in Cuddalore",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T15:50:40.000Z"
+      },
+      {
+        "text": "Watch: Kasaragod decides three-way battle: Kerala Elections 2026",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T10:04:50.000Z"
+      },
+      {
+        "text": "‘MLAs have the right’: Shivakumar backs cross-party demand for free IPL tickets, takes ‘gyaan’ dig at BJP's Surya",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T09:21:22.000Z"
+      },
+      {
+        "text": "T.N. Assembly election: Vasan announces five TMC(M) candidates, releases party’s manifesto",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T08:53:41.000Z"
+      },
+      {
+        "text": "BJP Gundaraj Hatao Desh Bachao",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-27T07:45:59.000Z"
+      }
+    ]
+  },
+  "public_reactions": [
+    {
+      "sentiment": "neutral",
+      "text": "Tamil Nadu Assembly election 2026: Voters’ awareness rally held in Cuddalore",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-2026-voters-awareness-rally-held-in-cuddalore/article70792102.ece"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Watch: Kasaragod decides three-way battle: Kerala Elections 2026",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/videos/watch-kasaragod-decides-three-way-battle-kerala-elections-2026/article70792036.ece"
+    },
+    {
+      "sentiment": "negative",
+      "text": "Assembly Elections LIVE: Former BJP T.N. president Annamalai unhappy with constituencies allocated by AIADMK",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/assembly-elections-kerala-assam-tamil-nadu-west-bengal-puducherry-2026-live/article70790956.ece"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "PDP MLA’s bill seeks 16 new districts in J&K",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/pdp-mla-s-bill-seeks-16-new-districts-in-jk-101774552207297.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "BJP Gundaraj Hatao Desh Bachao",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=_BJyj7mVOkE&lc=UgyzPcJNKVX5AJd6v_h4AaABAg"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "who are you mr verma ? now who is living in this place maybe your party BJP !",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=6dtE0wmrH9U&lc=Ugx73VEpGhyCZgVsRQ94AaABAg"
+    },
+    {
+      "sentiment": "positive",
+      "text": "Shame bjp",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=y1R8GfChzB8&lc=UgxIR25s0izszA8tTbp4AaABAg"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "‘MLAs have the right’: Shivakumar backs cross-party demand for free IPL tickets, takes ‘gyaan’ dig at BJP's Surya",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/mlas-have-the-right-shivakumar-backs-cross-party-demand-for-free-ipl-tickets-takes-gyaan-dig-at-bjps-surya-101774601672839.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "T.N. Assembly election: Vasan announces five TMC(M) candidates, releases party’s manifesto",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/vasan-announces-five-tmcm-candidates-releases-partys-manifesto/article70791744.ece"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Tamil Nadu’s Nitish Kumar or assertive chief? Edappadi Palaniswami confronts a battle of perceptions",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/edappadi-palaniswami-fights-political-reputation-of-becoming-tamil-nadus-nitish-kumar-subject-to-bjp-whims/article70788391.ece"
+    }
+  ],
+  "ai_insight": {
+    "text": "Analysis of \"BJP rally\" across 156 mentions shows concerning negative sentiment trends. The dominant emotion is neutral, indicating measured and objective discussion. Sentiment is improving compared to the earlier period. Recommend deploying targeted communication to address concerns and counter negative narratives within 24-48 hours.",
+    "expected_recovery": 7,
+    "confidence": 90,
+    "key_takeaways": [
+      "22% positive sentiment detected",
+      "Dominant emotion: neutral",
+      "19 news + 137 social mentions"
+    ],
+    "recommendations": [
+      "Recommend deploying targeted communication to address concerns and counter negative narratives within 24-48 hours."
+    ],
+    "risk_level": "medium"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "success": true,
+  "query": "water crisis",
+  "total_matches": 31,
+  "emotions": [
+    {
+      "emotion": "neutral",
+      "count": 21,
+      "percentage": 68,
+      "avg_confidence": 56
+    },
+    {
+      "emotion": "fear",
+      "count": 6,
+      "percentage": 19,
+      "avg_confidence": 81
+    },
+    {
+      "emotion": "disgust",
+      "count": 2,
+      "percentage": 6,
+      "avg_confidence": 61
+    },
+    {
+      "emotion": "anger",
+      "count": 1,
+      "percentage": 3,
+      "avg_confidence": 48
+    },
+    {
+      "emotion": "sadness",
+      "count": 1,
+      "percentage": 3,
+      "avg_confidence": 56
+    }
+  ],
+  "dominant_emotion": "neutral",
+  "sentiment_breakdown": {
+    "positive": 19,
+    "neutral": 61,
+    "negative": 19
+  },
+  "sample_content": [
+    {
+      "text": "Govt institute in Delhi sends 2,200 students home as fuel crisis hits hostel mess",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/govt-institute-in-delhi-sends-2-200-students-home-as-fuel-crisis-hits-hostel-mess-101774626250559.html",
+      "date": "2026-03-27T16:03:19.000Z"
+    },
+    {
+      "text": "'100 to 168 hours lost yearly': Raghav Chadha flags traffic crisis in metros, seeks national mission",
+      "emotion": "fear",
+      "sentiment": "negative",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/100-to-168-hours-lost-yearly-raghav-chadha-flags-traffic-crisis-in-metros-seeks-national-mission-101774624738239.html",
+      "date": "2026-03-27T15:40:07.000Z"
+    },
+    {
+      "text": "Tamil Nadu Assembly election 2026: Coonoor constituency needs a sustainable development model",
+      "emotion": "anger",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/coonoor-constituency-needs-a-sustainable-development-model-that-protects-environment-ensures-livelihood/article70787272.ece",
+      "date": "2026-03-27T08:56:14.000Z"
+    },
+    {
+      "text": "Taps in their homes dry for four days, Delhi residents forced to skip baths, buy water for daily needs",
+      "emotion": "disgust",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/taps-in-their-homes-dry-for-four-days-delhi-residents-forced-to-skip-baths-buy-water-for-daily-needs-10601502/",
+      "date": "2026-03-25T19:34:00.000Z"
+    },
+    {
+      "text": "People are really suffering a lot but no media coverage, no information regarding water supply, no responsibility, the system is clown 🤡. They don't have any empathy towards people .I am here in karo...",
+      "emotion": "sadness",
+      "sentiment": "negative",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=hVwDR_RQkXc&lc=Ugy136sY1cQc_etwQlN4AaABAg",
+      "date": "2026-03-25T23:13:19.000Z"
+    },
+    {
+      "text": "Raghav Chadha welcomes memes on his RS speeches, triggers flood in replies on X: From coconut water to 'ditching' AAP",
+      "emotion": "neutral",
+      "sentiment": "positive",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/raghav-chadha-welcomes-memes-on-his-rs-speeches-triggers-flood-in-replies-on-x-from-coconut-water-to-ditching-aap-101774612933016.html",
+      "date": "2026-03-27T12:13:46.000Z"
+    },
+    {
+      "text": "India fuel crisis live updates: Govt institute in Delhi sends students home; PM holds meeting with CMs",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/pm-modi-meet-with-cms-live-updates-chief-ministers-meeting-west-asia-conflict-us-iran-war-israel-parliament-101774577809534.html",
+      "date": "2026-03-27T03:12:18.000Z"
+    },
+    {
+      "text": "Gold, silver prices hold steady amid Middle East crisis: Check rates in Delhi, Mumbai, Chennai today",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/gold-silver-prices-hold-steady-amid-middle-east-crisis-check-rates-in-delhi-mumbai-chennai-today-101774500839205.html",
+      "date": "2026-03-26T06:05:18.000Z"
+    },
+    {
+      "text": "Repair work ongoing on war-footing: Minister visits water treatment plant after pipeline damage hits supply in multiple parts of Delhi",
+      "emotion": "fear",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/repair-work-ongoing-on-war-footing-minister-visits-water-treatment-plant-after-pipeline-damage-hits-supply-in-multiple-parts-of-delhi-10599380/",
+      "date": "2026-03-24T19:08:50.000Z"
+    },
+    {
+      "text": "Focus on water supply: Delhi Budget allocates Rs 9,000 crore to expand supply networks, reduce losses, and modernise treatment facilities",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/delhi-budget-2026-jal-board-allocation-water-supply-sewage-treatment-infrastructure-upgrades-10598208/",
+      "date": "2026-03-24T07:57:05.000Z"
+    }
+  ],
+  "source_breakdown": {
+    "news": 9,
+    "youtube": 22,
+    "twitter": 0,
+    "instagram": 0
+  },
+  "period": "30d",
+  "sentiment_score": 450,
+  "score_label": "Mixed Public Reaction",
+  "sentiment_before": {
+    "positive": 13,
+    "neutral": 73,
+    "negative": 13
+  },
+  "sentiment_after": {
+    "positive": 25,
+    "neutral": 50,
+    "negative": 25
+  },
+  "earlier_evidence": {
+    "mention_count": 15,
+    "sentiment": {
+      "positive": 13,
+      "neutral": 73,
+      "negative": 13
+    },
+    "source_breakdown": {
+      "news": 2,
+      "youtube": 13,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "So less water since last 4 days",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-25T16:14:55.000Z"
+      },
+      {
+        "text": "Repair work ongoing on war-footing: Minister visits water treatment plant after pipeline damage hits supply in multiple parts of Delhi",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-24T19:08:50.000Z"
+      },
+      {
+        "text": "Social, Economical, Cultural, Political, Science and Technological, Environmental and energy Crisis is knocking at the door, which, has been manipulated by the mainstream political parties from UPA to...",
+        "sentiment": "negative",
+        "source": "youtube",
+        "date": "2026-03-24T08:54:53.000Z"
+      },
+      {
+        "text": "Focus on water supply: Delhi Budget allocates Rs 9,000 crore to expand supply networks, reduce losses, and modernise treatment facilities",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-24T07:57:05.000Z"
+      },
+      {
+        "text": "Government do nothing 😞 \nGovt failed in education, water, safety, food, and all the things. Government do nothing accept taxes.",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-23T12:08:06.000Z"
+      }
+    ]
+  },
+  "recent_evidence": {
+    "mention_count": 16,
+    "sentiment": {
+      "positive": 25,
+      "neutral": 50,
+      "negative": 25
+    },
+    "source_breakdown": {
+      "news": 7,
+      "youtube": 9,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "Govt institute in Delhi sends 2,200 students home as fuel crisis hits hostel mess",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T16:03:19.000Z"
+      },
+      {
+        "text": "'100 to 168 hours lost yearly': Raghav Chadha flags traffic crisis in metros, seeks national mission",
+        "sentiment": "negative",
+        "source": "news",
+        "date": "2026-03-27T15:40:07.000Z"
+      },
+      {
+        "text": "Raghav Chadha welcomes memes on his RS speeches, triggers flood in replies on X: From coconut water to 'ditching' AAP",
+        "sentiment": "positive",
+        "source": "news",
+        "date": "2026-03-27T12:13:46.000Z"
+      },
+      {
+        "text": "Tamil Nadu Assembly election 2026: Coonoor constituency needs a sustainable development model",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-27T08:56:14.000Z"
+      },
+      {
+        "text": "They can put some adventure water sports and zip lines or rope car in these places",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-27T06:57:16.000Z"
+      }
+    ]
+  },
+  "public_reactions": [
+    {
+      "sentiment": "neutral",
+      "text": "Govt institute in Delhi sends 2,200 students home as fuel crisis hits hostel mess",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/govt-institute-in-delhi-sends-2-200-students-home-as-fuel-crisis-hits-hostel-mess-101774626250559.html"
+    },
+    {
+      "sentiment": "negative",
+      "text": "'100 to 168 hours lost yearly': Raghav Chadha flags traffic crisis in metros, seeks national mission",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/100-to-168-hours-lost-yearly-raghav-chadha-flags-traffic-crisis-in-metros-seeks-national-mission-101774624738239.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Tamil Nadu Assembly election 2026: Coonoor constituency needs a sustainable development model",
+      "source": "news",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/coonoor-constituency-needs-a-sustainable-development-model-that-protects-environment-ensures-livelihood/article70787272.ece"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Taps in their homes dry for four days, Delhi residents forced to skip baths, buy water for daily needs",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/taps-in-their-homes-dry-for-four-days-delhi-residents-forced-to-skip-baths-buy-water-for-daily-needs-10601502/"
+    },
+    {
+      "sentiment": "negative",
+      "text": "People are really suffering a lot but no media coverage, no information regarding water supply, no responsibility, the system is clown 🤡. They don't have any empathy towards people .I am here in karo...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=hVwDR_RQkXc&lc=Ugy136sY1cQc_etwQlN4AaABAg"
+    },
+    {
+      "sentiment": "positive",
+      "text": "Raghav Chadha welcomes memes on his RS speeches, triggers flood in replies on X: From coconut water to 'ditching' AAP",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/raghav-chadha-welcomes-memes-on-his-rs-speeches-triggers-flood-in-replies-on-x-from-coconut-water-to-ditching-aap-101774612933016.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "India fuel crisis live updates: Govt institute in Delhi sends students home; PM holds meeting with CMs",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/pm-modi-meet-with-cms-live-updates-chief-ministers-meeting-west-asia-conflict-us-iran-war-israel-parliament-101774577809534.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Gold, silver prices hold steady amid Middle East crisis: Check rates in Delhi, Mumbai, Chennai today",
+      "source": "news",
+      "source_url": "https://www.hindustantimes.com/india-news/gold-silver-prices-hold-steady-amid-middle-east-crisis-check-rates-in-delhi-mumbai-chennai-today-101774500839205.html"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Repair work ongoing on war-footing: Minister visits water treatment plant after pipeline damage hits supply in multiple parts of Delhi",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/repair-work-ongoing-on-war-footing-minister-visits-water-treatment-plant-after-pipeline-damage-hits-supply-in-multiple-parts-of-delhi-10599380/"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Focus on water supply: Delhi Budget allocates Rs 9,000 crore to expand supply networks, reduce losses, and modernise treatment facilities",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/delhi-budget-2026-jal-board-allocation-water-supply-sewage-treatment-infrastructure-upgrades-10598208/"
+    }
+  ],
+  "ai_insight": {
+    "text": "Analysis of \"water crisis\" across 31 mentions shows mixed sentiment trends. The dominant emotion is neutral, indicating measured and objective discussion. Sentiment is improving compared to the earlier period. Recommend monitoring closely and preparing responsive communication strategies.",
+    "expected_recovery": 7,
+    "confidence": 70,
+    "key_takeaways": [
+      "19% positive sentiment detected",
+      "Dominant emotion: neutral",
+      "9 news + 22 social mentions"
+    ],
+    "recommendations": [
+      "Recommend monitoring closely and preparing responsive communication strategies."
+    ],
+    "risk_level": "low"
+  }
+}

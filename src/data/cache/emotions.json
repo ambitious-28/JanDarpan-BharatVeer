@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "emotions": [
+    {
+      "emotion": "neutral",
+      "count": 1379,
+      "percentage": 60,
+      "avg_confidence": 57
+    },
+    {
+      "emotion": "fear",
+      "count": 566,
+      "percentage": 25,
+      "avg_confidence": 69
+    },
+    {
+      "emotion": "joy",
+      "count": 135,
+      "percentage": 6,
+      "avg_confidence": 60
+    },
+    {
+      "emotion": "anger",
+      "count": 102,
+      "percentage": 4,
+      "avg_confidence": 58
+    },
+    {
+      "emotion": "sadness",
+      "count": 62,
+      "percentage": 3,
+      "avg_confidence": 67
+    },
+    {
+      "emotion": "surprise",
+      "count": 37,
+      "percentage": 2,
+      "avg_confidence": 57
+    },
+    {
+      "emotion": "disgust",
+      "count": 12,
+      "percentage": 1,
+      "avg_confidence": 53
+    }
+  ],
+  "dominant_emotion": "neutral",
+  "total_mentions": 2293,
+  "source_breakdown": {
+    "news": 180,
+    "youtube": 2113,
+    "twitter": 0,
+    "instagram": 0
+  },
+  "period": "7d",
+  "constituency_id": null
+}

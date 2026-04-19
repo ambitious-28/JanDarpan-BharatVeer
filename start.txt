@@ -1,0 +1,123 @@
+AI Sentiment Intelligence Platform - Setup & Run Guide
+======================================================
+
+PREREQUISITES
+- Node.js (v18+)
+- Python 3.11+
+- npm
+
+STEP 1: Install Frontend Dependencies
+--------------------------------------
+npm install
+
+STEP 2: Install Token Server Dependencies
+------------------------------------------
+cd server
+npm install
+cd ..
+
+STEP 3: Set Up Python Agent
+----------------------------
+cd agent
+
+Create the virtual environment (command is venv, not venc):
+  python -m venv .venv
+  (or on Windows if "python" is wrong: py -3 -m venv .venv)
+
+This can take 1–2+ minutes on OneDrive folders; the cursor may sit with no new
+lines until it finishes. If it never returns, try pausing OneDrive sync for this
+project folder or moving the repo to a non-OneDrive path (e.g. C:\dev\...).
+
+Activate the venv:
+  macOS/Linux:  source .venv/bin/activate
+  Windows CMD:  .venv\Scripts\activate.bat
+  Windows PowerShell:
+    .\.venv\Scripts\Activate.ps1
+    If you get "running scripts is disabled", run once:
+    Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+Install dependencies (also slow on OneDrive; wait for "Successfully installed"):
+  python -m pip install --upgrade pip
+  python -m pip install -r requirements.txt
+
+cd ..
+
+STEP 4: Configure Environment
+------------------------------
+Create a .env.local file in the project root with:
+
+LIVEKIT_URL=wss://your-livekit-url
+LIVEKIT_API_KEY=your_livekit_api_key
+LIVEKIT_API_SECRET=your_livekit_api_secret
+DEEPGRAM_API_KEY=your_deepgram_key
+GOOGLE_API_KEY=your_gemini_key
+ELEVEN_API_KEY=your_elevenlabs_key
+ELEVENLABS_VOICE_ID=your_voice_id
+LIVEAVATAR_API_KEY=your_heygen_liveavatar_key
+LIVEAVATAR_AVATAR_ID=your_avatar_id
+VITE_LIVEKIT_URL=wss://your-livekit-url
+
+Heatmaps page (real Google Map + Delhi constituency list + area highlight):
+  VITE_GOOGLE_MAPS_API_KEY=your_browser_maps_key
+  In Google Cloud: enable Maps JavaScript API and Geocoding API; restrict key by HTTP referrer
+  (e.g. http://localhost:5173/*). Billing must be on for Maps Platform.
+  For real administrative boundary polygons (not only a geocoder viewport rectangle), add:
+  VITE_GOOGLE_MAPS_MAP_ID=your_vector_map_id
+  Create a Vector Map ID in Map Management, attach a map style that enables the Locality (and/or other)
+  boundary layers you need for data-driven styling. Same GCP project as the API key.
+  Doc: https://developers.google.com/maps/documentation/javascript/dds-boundaries/start
+
+  Heatmaps map: use “Delhi AC” for bundled assembly polygons (DataMeet ECI-derived GeoJSON) or “Google” for geocoding.
+  Regenerate boundaries: npm run build:delhi-ac-geo (needs shapefile under scripts/delhi-ac-build/).
+
+Optional geospatial JSON API for heatmap data:
+  VITE_API_BASE_URL=http://localhost:3002
+
+STEP 5: Run the Project (3 terminals needed)
+---------------------------------------------
+
+Terminal 1 - Frontend + Token Server:
+  npm run dev:all
+
+Terminal 2 - Python AI Agent:
+  cd agent
+  source .venv/bin/activate                    # macOS/Linux
+  # Windows PowerShell: .\.venv\Scripts\Activate.ps1 #Windows:.venv\Scripts\Activate.ps1
+  python agent.py dev
+
+OR run frontend and server separately:
+  Terminal 1: npm run dev          (Vite dev server on port 5173)
+  Terminal 2: npm run server       (Token server on port 3001)
+  Terminal 3 (macOS/Linux): cd agent && source .venv/bin/activate && python agent.py dev
+  Terminal 3 (Windows PowerShell):
+    cd agent; .\.venv\Scripts\Activate.ps1; python agent.py dev
+
+STEP 6: Open in Browser
+------------------------
+http://localhost:5173
+
+PAGES
+-----
+/home                    - Dashboard with metrics, news feed, trending issues
+/event-impact            - Event sentiment analysis
+/heatmaps                - Geographic sentiment heatmaps
+/field-feedback           - Public issue feedback collection
+/sentiment-intelligence  - Sentiment trends and analytics
+/ai-advisor              - AI Political Advisor (voice + HeyGen avatar)
+
+AI ADVISOR PAGE USAGE
+---------------------
+1. Navigate to /ai-advisor
+2. Click "Start Session" to connect
+3. Speak into your microphone to ask questions
+4. Use suggested topic pills for quick queries
+5. Click "Get Daily Briefing" for a summary
+6. The HeyGen avatar will appear and speak responses
+7. Click the red phone button to end the session
+
+TECH STACK
+----------
+Frontend: React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Recharts
+LiveKit:  @livekit/components-react, livekit-client
+Backend:  Express (token server), Python (LiveKit agent)
+AI:       Deepgram (STT), Google Gemini (LLM), ElevenLabs (TTS), HeyGen LiveAvatar

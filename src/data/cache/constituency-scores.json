@@ -1,0 +1,322 @@
+{
+  "2": {
+    "success": true,
+    "current": {
+      "id": 338,
+      "constituency_id": 2,
+      "booth_id": null,
+      "sentiment_score": 450,
+      "positive_pct": "0.00",
+      "neutral_pct": "100.00",
+      "negative_pct": "0.00",
+      "data_points_count": 1,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 1
+      },
+      "confidence_score": "55.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T05:13:57.559Z",
+      "created_at": "2026-03-27T05:13:57.559Z",
+      "constituency_name": "Burari",
+      "district": "Central Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      }
+    ],
+    "period": "24h"
+  },
+  "7": {
+    "success": true,
+    "current": {
+      "id": 483,
+      "constituency_id": 7,
+      "booth_id": null,
+      "sentiment_score": 0,
+      "positive_pct": "0.00",
+      "neutral_pct": "0.00",
+      "negative_pct": "100.00",
+      "data_points_count": 1,
+      "source_breakdown": {
+        "news": 1,
+        "youtube": 0
+      },
+      "confidence_score": "55.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:01.863Z",
+      "created_at": "2026-03-27T16:00:01.863Z",
+      "constituency_name": "Bawana",
+      "district": "North Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "0.00000000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "100.0000000000000000",
+        "avg_neutral": "0.00000000000000000000"
+      }
+    ],
+    "period": "24h"
+  },
+  "14": {
+    "success": true,
+    "current": {
+      "id": 482,
+      "constituency_id": 14,
+      "booth_id": null,
+      "sentiment_score": 0,
+      "positive_pct": "0.00",
+      "neutral_pct": "0.00",
+      "negative_pct": "100.00",
+      "data_points_count": 2,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 2
+      },
+      "confidence_score": "60.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:01.715Z",
+      "created_at": "2026-03-27T16:00:01.715Z",
+      "constituency_name": "Shalimar Bagh",
+      "district": "North West Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "0.00000000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "100.0000000000000000",
+        "avg_neutral": "0.00000000000000000000"
+      }
+    ],
+    "period": "24h"
+  },
+  "23": {
+    "success": true,
+    "current": {
+      "id": 481,
+      "constituency_id": 23,
+      "booth_id": null,
+      "sentiment_score": 450,
+      "positive_pct": "0.00",
+      "neutral_pct": "100.00",
+      "negative_pct": "0.00",
+      "data_points_count": 3,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 3
+      },
+      "confidence_score": "65.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:01.563Z",
+      "created_at": "2026-03-27T16:00:01.563Z",
+      "constituency_name": "Karol Bagh",
+      "district": "Central Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-24T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      },
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "382.8823529411764706",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "14.9485294117647059",
+        "avg_neutral": "85.0514705882352941"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "376.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "16.4903773584905660",
+        "avg_neutral": "83.5096226415094340"
+      }
+    ],
+    "period": "24h"
+  },
+  "24": {
+    "success": true,
+    "current": {
+      "id": 290,
+      "constituency_id": 24,
+      "booth_id": null,
+      "sentiment_score": 450,
+      "positive_pct": "0.00",
+      "neutral_pct": "100.00",
+      "negative_pct": "0.00",
+      "data_points_count": 1,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 1
+      },
+      "confidence_score": "55.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T04:04:04.021Z",
+      "created_at": "2026-03-27T04:04:04.021Z",
+      "constituency_name": "Patel Nagar",
+      "district": "New Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      }
+    ],
+    "period": "24h"
+  },
+  "32": {
+    "success": true,
+    "current": {
+      "id": 484,
+      "constituency_id": 32,
+      "booth_id": null,
+      "sentiment_score": 0,
+      "positive_pct": "0.00",
+      "neutral_pct": "0.00",
+      "negative_pct": "100.00",
+      "data_points_count": 1,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 1
+      },
+      "confidence_score": "55.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:02.014Z",
+      "created_at": "2026-03-27T16:00:02.014Z",
+      "constituency_name": "Uttam Nagar",
+      "district": "South West Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "900.0000000000000000",
+        "avg_positive": "100.0000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "0.00000000000000000000"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "0.00000000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "100.0000000000000000",
+        "avg_neutral": "0.00000000000000000000"
+      }
+    ],
+    "period": "24h"
+  },
+  "37": {
+    "success": true,
+    "current": {
+      "id": 478,
+      "constituency_id": 37,
+      "booth_id": null,
+      "sentiment_score": 104,
+      "positive_pct": "0.00",
+      "neutral_pct": "23.08",
+      "negative_pct": "76.92",
+      "data_points_count": 13,
+      "source_breakdown": {
+        "news": 0,
+        "youtube": 13
+      },
+      "confidence_score": "95.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:01.266Z",
+      "created_at": "2026-03-27T16:00:01.266Z",
+      "constituency_name": "Palam",
+      "district": "South West Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "0.00000000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "100.0000000000000000",
+        "avg_neutral": "0.00000000000000000000"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "101.4848484848484848",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "77.4287878787878788",
+        "avg_neutral": "22.5712121212121212"
+      }
+    ],
+    "period": "24h"
+  },
+  "40": {
+    "success": true,
+    "current": {
+      "id": 480,
+      "constituency_id": 40,
+      "booth_id": null,
+      "sentiment_score": 450,
+      "positive_pct": "0.00",
+      "neutral_pct": "100.00",
+      "negative_pct": "0.00",
+      "data_points_count": 4,
+      "source_breakdown": {
+        "news": 4,
+        "youtube": 0
+      },
+      "confidence_score": "70.00",
+      "time_period": "24h",
+      "recorded_at": "2026-03-27T16:00:01.415Z",
+      "created_at": "2026-03-27T16:00:01.415Z",
+      "constituency_name": "New Delhi",
+      "district": "New Delhi"
+    },
+    "trend": [
+      {
+        "date": "2026-03-24T18:30:00.000Z",
+        "avg_score": "450.0000000000000000",
+        "avg_positive": "0.00000000000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "100.0000000000000000"
+      },
+      {
+        "date": "2026-03-25T18:30:00.000Z",
+        "avg_score": "661.7647058823529412",
+        "avg_positive": "47.0585294117647059",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "52.9414705882352941"
+      },
+      {
+        "date": "2026-03-26T18:30:00.000Z",
+        "avg_score": "521.6415094339622642",
+        "avg_positive": "15.8800000000000000",
+        "avg_negative": "0.00000000000000000000",
+        "avg_neutral": "84.1200000000000000"
+      }
+    ],
+    "period": "24h"
+  }
+}

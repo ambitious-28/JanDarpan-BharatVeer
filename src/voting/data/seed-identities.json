@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Featured Demo Voter 1",
+    "aadhaar": "033223646986",
+    "age_range": "18-25",
+    "gender": "female",
+    "constituency_id": 1
+  },
+  {
+    "label": "Featured Demo Voter 2",
+    "aadhaar": "549330913601",
+    "age_range": "26-35",
+    "gender": "male",
+    "constituency_id": 5
+  },
+  {
+    "label": "Featured Demo Voter 3",
+    "aadhaar": "995641782185",
+    "age_range": "36-50",
+    "gender": "female",
+    "constituency_id": 12
+  },
+  {
+    "label": "Featured Demo Voter 4",
+    "aadhaar": "225742019570",
+    "age_range": "51-65",
+    "gender": "male",
+    "constituency_id": 21
+  },
+  {
+    "label": "Featured Demo Voter 5",
+    "aadhaar": "564629869473",
+    "age_range": "65+",
+    "gender": "other",
+    "constituency_id": 35
+  },
+  {
+    "label": "Featured Demo Voter 6",
+    "aadhaar": "245494108307",
+    "age_range": "26-35",
+    "gender": "female",
+    "constituency_id": 43
+  },
+  {
+    "label": "Featured Demo Voter 7",
+    "aadhaar": "312932924491",
+    "age_range": "36-50",
+    "gender": "male",
+    "constituency_id": 55
+  },
+  {
+    "label": "Featured Demo Voter 8",
+    "aadhaar": "689650471008",
+    "age_range": "18-25",
+    "gender": "other",
+    "constituency_id": 69
+  }
+]

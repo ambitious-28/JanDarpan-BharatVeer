@@ -1,0 +1,240 @@
+:root {
+  --bg-a: #f4f8fb;
+  --bg-b: #eef2f7;
+  --card: #ffffff;
+  --ink-strong: #0f172a;
+  --ink-mid: #475569;
+  --muted: #94a3b8;
+  --ring: #dbe5ef;
+  --shadow-soft: 0 18px 55px rgba(15, 23, 42, 0.12);
+  --shadow-hover: 0 24px 70px rgba(15, 23, 42, 0.17);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Sora", "Segoe UI Variable", "Aptos", "Helvetica Neue", sans-serif;
+  color: var(--ink-strong);
+  background:
+    radial-gradient(circle at 18% 10%, #dff6ff 0%, transparent 38%),
+    radial-gradient(circle at 85% 95%, #e4ecff 0%, transparent 42%),
+    linear-gradient(140deg, var(--bg-a), var(--bg-b));
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 36px 16px;
+}
+
+.gauge-card {
+  width: min(760px, 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
+  border: 1px solid #e7edf5;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  padding: clamp(20px, 3vw, 34px);
+  position: relative;
+  overflow: hidden;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.gauge-card::before {
+  content: "";
+  position: absolute;
+  inset: -40% auto auto -30%;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(74, 222, 255, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.gauge-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-header h1 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  letter-spacing: 0.02em;
+}
+
+.card-header p {
+  margin: 8px 0 0;
+  font-size: 0.96rem;
+  color: var(--ink-mid);
+}
+
+.gauge-wrap {
+  margin-top: 18px;
+  position: relative;
+}
+
+.gauge-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.track {
+  fill: none;
+  stroke: var(--ring);
+  stroke-width: 25;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
+
+.segment {
+  opacity: 0.43;
+  transform-origin: 210px 210px;
+  transition:
+    opacity 340ms ease,
+    transform 340ms ease,
+    filter 340ms ease;
+}
+
+.segment.active {
+  opacity: 1;
+  transform: scale(1.04);
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.45));
+}
+
+.segment-path {
+  fill: none;
+  stroke-width: 24;
+  stroke-linecap: round;
+}
+
+#seg-poor {
+  stroke: url(#grad-poor);
+}
+
+#seg-average {
+  stroke: url(#grad-average);
+}
+
+#seg-good {
+  stroke: url(#grad-good);
+}
+
+#seg-excellent {
+  stroke: url(#grad-excellent);
+}
+
+.needle-group {
+  transform-origin: 210px 210px;
+  transition: filter 250ms ease;
+}
+
+.gauge-card:hover .needle-group {
+  filter: drop-shadow(0 0 9px rgba(56, 189, 248, 0.45));
+}
+
+.needle-glow {
+  fill: url(#needle-glow);
+}
+
+.needle {
+  stroke: #0f172a;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.needle-cap {
+  fill: #0f172a;
+}
+
+.needle-cap-inner {
+  fill: #38bdf8;
+}
+
+.segment-tags {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.segment-tag {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e4ebf5;
+  border-radius: 12px;
+  padding: 7px 10px;
+  text-align: center;
+  min-width: 112px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+  transition:
+    opacity 280ms ease,
+    transform 280ms ease,
+    border-color 280ms ease,
+    box-shadow 280ms ease;
+  opacity: 0.65;
+}
+
+.segment-tag strong {
+  display: block;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.segment-tag span {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.8rem;
+  color: var(--ink-mid);
+}
+
+.segment-tag.active {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.05);
+  border-color: #b8dfff;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.22), 0 10px 26px rgba(15, 23, 42, 0.13);
+}
+
+.score-block {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.score-value {
+  margin: 0;
+  font-size: clamp(2rem, 5.2vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.score-meaning {
+  margin: 6px 0 0;
+  font-size: clamp(0.98rem, 2.2vw, 1.1rem);
+  color: var(--ink-mid);
+  font-weight: 500;
+}
+
+@media (max-width: 680px) {
+  .gauge-card {
+    border-radius: 18px;
+    padding: 18px;
+  }
+
+  .segment-tag {
+    min-width: 92px;
+    padding: 6px 8px;
+  }
+
+  .segment-tag strong {
+    font-size: 0.67rem;
+  }
+
+  .segment-tag span {
+    font-size: 0.73rem;
+  }
+}

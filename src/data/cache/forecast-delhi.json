@@ -1,0 +1,284 @@
+{
+  "success": true,
+  "data_mode": "full",
+  "data_note": null,
+  "query": "delhi",
+  "district": "All Delhi",
+  "generated_at": "2026-03-27T21:39:06.523Z",
+  "data_points": 9,
+  "source_breakdown": {
+    "news": 117,
+    "youtube": 1191,
+    "twitter": 0,
+    "instagram": 0,
+    "total": 1308
+  },
+  "historical": [
+    {
+      "date": "2026-03-18",
+      "sentiment_score": 413,
+      "positive": 17,
+      "neutral": 58,
+      "negative": 25,
+      "total_mentions": 12,
+      "sources": {
+        "news": 1,
+        "youtube": 11,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-19",
+      "sentiment_score": 513,
+      "positive": 30,
+      "neutral": 55,
+      "negative": 15,
+      "total_mentions": 71,
+      "sources": {
+        "news": 2,
+        "youtube": 69,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-20",
+      "sentiment_score": 397,
+      "positive": 24,
+      "neutral": 41,
+      "negative": 35,
+      "total_mentions": 136,
+      "sources": {
+        "news": 1,
+        "youtube": 135,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-21",
+      "sentiment_score": 358,
+      "positive": 13,
+      "neutral": 54,
+      "negative": 33,
+      "total_mentions": 127,
+      "sources": {
+        "news": 0,
+        "youtube": 127,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-22",
+      "sentiment_score": 342,
+      "positive": 7,
+      "neutral": 62,
+      "negative": 31,
+      "total_mentions": 117,
+      "sources": {
+        "news": 3,
+        "youtube": 114,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-23",
+      "sentiment_score": 502,
+      "positive": 26,
+      "neutral": 59,
+      "negative": 15,
+      "total_mentions": 163,
+      "sources": {
+        "news": 23,
+        "youtube": 140,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-24",
+      "sentiment_score": 508,
+      "positive": 23,
+      "neutral": 68,
+      "negative": 10,
+      "total_mentions": 164,
+      "sources": {
+        "news": 23,
+        "youtube": 141,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-25",
+      "sentiment_score": 545,
+      "positive": 40,
+      "neutral": 41,
+      "negative": 19,
+      "total_mentions": 347,
+      "sources": {
+        "news": 34,
+        "youtube": 313,
+        "twitter": 0,
+        "instagram": 0
+      }
+    },
+    {
+      "date": "2026-03-26",
+      "sentiment_score": 479,
+      "positive": 29,
+      "neutral": 49,
+      "negative": 22,
+      "total_mentions": 171,
+      "sources": {
+        "news": 30,
+        "youtube": 141,
+        "twitter": 0,
+        "instagram": 0
+      }
+    }
+  ],
+  "current_score": 479,
+  "forecasts": [
+    {
+      "day": 1,
+      "date": "2026-03-28",
+      "predicted": 504,
+      "upper_bound": 604,
+      "lower_bound": 405,
+      "confidence": 89
+    },
+    {
+      "day": 2,
+      "date": "2026-03-29",
+      "predicted": 514,
+      "upper_bound": 655,
+      "lower_bound": 373,
+      "confidence": 86
+    },
+    {
+      "day": 3,
+      "date": "2026-03-30",
+      "predicted": 524,
+      "upper_bound": 697,
+      "lower_bound": 351,
+      "confidence": 83
+    },
+    {
+      "day": 4,
+      "date": "2026-03-31",
+      "predicted": 533,
+      "upper_bound": 733,
+      "lower_bound": 334,
+      "confidence": 80
+    },
+    {
+      "day": 5,
+      "date": "2026-04-01",
+      "predicted": 543,
+      "upper_bound": 766,
+      "lower_bound": 320,
+      "confidence": 77
+    },
+    {
+      "day": 6,
+      "date": "2026-04-02",
+      "predicted": 553,
+      "upper_bound": 797,
+      "lower_bound": 308,
+      "confidence": 74
+    },
+    {
+      "day": 7,
+      "date": "2026-04-03",
+      "predicted": 562,
+      "upper_bound": 826,
+      "lower_bound": 298,
+      "confidence": 71
+    },
+    {
+      "day": 8,
+      "date": "2026-04-04",
+      "predicted": 572,
+      "upper_bound": 854,
+      "lower_bound": 290,
+      "confidence": 68
+    },
+    {
+      "day": 9,
+      "date": "2026-04-05",
+      "predicted": 582,
+      "upper_bound": 881,
+      "lower_bound": 282,
+      "confidence": 65
+    },
+    {
+      "day": 10,
+      "date": "2026-04-06",
+      "predicted": 591,
+      "upper_bound": 900,
+      "lower_bound": 276,
+      "confidence": 62
+    },
+    {
+      "day": 11,
+      "date": "2026-04-07",
+      "predicted": 601,
+      "upper_bound": 900,
+      "lower_bound": 270,
+      "confidence": 59
+    },
+    {
+      "day": 12,
+      "date": "2026-04-08",
+      "predicted": 611,
+      "upper_bound": 900,
+      "lower_bound": 265,
+      "confidence": 56
+    },
+    {
+      "day": 13,
+      "date": "2026-04-09",
+      "predicted": 620,
+      "upper_bound": 900,
+      "lower_bound": 260,
+      "confidence": 53
+    },
+    {
+      "day": 14,
+      "date": "2026-04-10",
+      "predicted": 630,
+      "upper_bound": 900,
+      "lower_bound": 256,
+      "confidence": 50
+    }
+  ],
+  "trend": {
+    "direction": "positive",
+    "velocity": "9.65",
+    "weekly_change": "+13.6%",
+    "daily_change": "9.65"
+  },
+  "volatility": {
+    "level": "medium",
+    "value": "10.3%",
+    "std_dev": "50.92"
+  },
+  "risk_alerts": [
+    {
+      "type": "stable",
+      "severity": "none",
+      "message": "Sentiment is stable - no risk signals detected",
+      "recommendation": "Continue current strategy and monitoring"
+    }
+  ],
+  "model": {
+    "name": "Double Exponential Smoothing (Holt)",
+    "alpha": 0.3,
+    "beta": 0.1,
+    "data_points": 9
+  }
+}

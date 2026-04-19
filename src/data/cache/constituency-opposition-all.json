@@ -1,0 +1,30 @@
+{
+  "1": {
+    "success": true,
+    "actors": []
+  },
+  "10": {
+    "success": true,
+    "actors": []
+  },
+  "20": {
+    "success": true,
+    "actors": []
+  },
+  "40": {
+    "success": true,
+    "actors": [
+      {
+        "name": "Kejriwal",
+        "party": "AAP",
+        "activity": "1 mentions in news/social media in last 30 days",
+        "impact": "Minimal",
+        "reach": "Low reach"
+      }
+    ]
+  },
+  "60": {
+    "success": true,
+    "actors": []
+  }
+}

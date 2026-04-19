@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "query": "delhi politics",
+  "total_matches": 3,
+  "emotions": [
+    {
+      "emotion": "neutral",
+      "count": 2,
+      "percentage": 67,
+      "avg_confidence": 67
+    },
+    {
+      "emotion": "fear",
+      "count": 1,
+      "percentage": 33,
+      "avg_confidence": 94
+    }
+  ],
+  "dominant_emotion": "neutral",
+  "sentiment_breakdown": {
+    "positive": 0,
+    "neutral": 67,
+    "negative": 33
+  },
+  "sample_content": [
+    {
+      "text": "Udhayanidhi, DMK and ’16 RDX’: Delhi Assembly’s latest hoax bomb threat has references to TN politics",
+      "emotion": "fear",
+      "sentiment": "neutral",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/delhi-vidhan-sabha-hoax-bomb-threat-email-rdx-budget-10600463/",
+      "date": "2026-03-25T09:46:41.000Z"
+    },
+    {
+      "text": "Sir, jab aap jail gaye the tab mujhe kaafi dukh hua tha. Tab laga ki ab Delhi ka kya hoga. Phir jab aap wapas aaye to ek alag hi soch aayi ki ab phir se Delhi ki politics garam hone wali hai.\n\nLekin h...",
+      "emotion": "neutral",
+      "sentiment": "neutral",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=IJBzXYAfu0A&lc=UgwTh9EnKrFgOTdeoE54AaABAg",
+      "date": "2026-03-25T11:37:53.000Z"
+    }
+  ],
+  "source_breakdown": {
+    "news": 1,
+    "youtube": 2,
+    "twitter": 0,
+    "instagram": 0
+  },
+  "period": "30d",
+  "sentiment_score": 302,
+  "score_label": "Negative Public Sentiment",
+  "sentiment_before": {
+    "positive": 0,
+    "neutral": 100,
+    "negative": 0
+  },
+  "sentiment_after": {
+    "positive": 0,
+    "neutral": 50,
+    "negative": 50
+  },
+  "earlier_evidence": {
+    "mention_count": 1,
+    "sentiment": {
+      "positive": 0,
+      "neutral": 100,
+      "negative": 0
+    },
+    "source_breakdown": {
+      "news": 1,
+      "youtube": 0,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "Udhayanidhi, DMK and ’16 RDX’: Delhi Assembly’s latest hoax bomb threat has references to TN politics",
+        "sentiment": "neutral",
+        "source": "news",
+        "date": "2026-03-25T09:46:41.000Z"
+      }
+    ]
+  },
+  "recent_evidence": {
+    "mention_count": 2,
+    "sentiment": {
+      "positive": 0,
+      "neutral": 50,
+      "negative": 50
+    },
+    "source_breakdown": {
+      "news": 0,
+      "youtube": 2,
+      "twitter": 0,
+      "instagram": 0
+    },
+    "proofs": [
+      {
+        "text": "Sir, jab aap jail gaye the tab mujhe kaafi dukh hua tha. Tab laga ki ab Delhi ka kya hoga. Phir jab aap wapas aaye to ek alag hi soch aayi ki ab phir se Delhi ki politics garam hone wali hai.\n\nLekin h...",
+        "sentiment": "neutral",
+        "source": "youtube",
+        "date": "2026-03-25T11:37:53.000Z"
+      }
+    ]
+  },
+  "public_reactions": [
+    {
+      "sentiment": "neutral",
+      "text": "Udhayanidhi, DMK and ’16 RDX’: Delhi Assembly’s latest hoax bomb threat has references to TN politics",
+      "source": "news",
+      "source_url": "https://indianexpress.com/article/cities/delhi/delhi-vidhan-sabha-hoax-bomb-threat-email-rdx-budget-10600463/"
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Sir, jab aap jail gaye the tab mujhe kaafi dukh hua tha. Tab laga ki ab Delhi ka kya hoga. Phir jab aap wapas aaye to ek alag hi soch aayi ki ab phir se Delhi ki politics garam hone wali hai.\n\nLekin h...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=IJBzXYAfu0A&lc=UgwTh9EnKrFgOTdeoE54AaABAg"
+    }
+  ],
+  "ai_insight": {
+    "text": "Analysis of \"delhi politics\" across 3 mentions shows concerning negative sentiment trends. The dominant emotion is neutral, indicating measured and objective discussion. Sentiment is stable compared to the earlier period. Recommend deploying targeted communication to address concerns and counter negative narratives within 24-48 hours.",
+    "expected_recovery": 11,
+    "confidence": 58,
+    "key_takeaways": [
+      "0% positive sentiment detected",
+      "Dominant emotion: neutral",
+      "1 news + 2 social mentions"
+    ],
+    "recommendations": [
+      "Recommend deploying targeted communication to address concerns and counter negative narratives within 24-48 hours."
+    ],
+    "risk_level": "medium"
+  }
+}
